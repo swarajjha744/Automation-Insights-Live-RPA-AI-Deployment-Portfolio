@@ -1,0 +1,511 @@
+project_id,company_id,project_name,start_date,completion_date,project_status,automation_type,robots_deployed,budget_usd,annual_savings_usd,roi_percent,department,implementation_partner,country,industry,employee_hours_saved,ai_enabled,cloud_deployment
+PRJ000001,CMP04872,Prism Automation Initiative,2017-04-23,,Active,Customer Onboarding,27,10889,17248,158.4,Content Moderation,Cyient,Vietnam,Government & Public Sector,69944,Yes,Yes
+PRJ000002,CMP04395,Sentinel Process Reengineering,2023-07-29,2024-03-16,Completed,Claims Processing,44,1069470,579652,54.2,Customer Onboarding,Tech Mahindra,South Africa,Mining & Metals,31856,No,Yes
+PRJ000003,CMP01477,Sentinel Task Automation,2021-03-10,2022-12-22,Completed,Email Automation,18,43509,23494,54.0,Finance & Accounting,EXL Service,United States,Nonprofit & NGO,5935,No,Yes
+PRJ000004,CMP35527,Sierra RPA Deployment Integrator,2020-08-05,2021-08-24,Completed,Employee Onboarding,3,633230,1100338,173.8,Customer Support,PwC,United Kingdom,Banking & Financial Services,64999,No,Yes
+PRJ000005,CMP34581,Horizon Cognitive Stream Optimizer,2021-09-26,,Active,Customer Onboarding,79,367761,628931,171,Operations,Infosys,India,Healthcare & Pharmaceuticals,46921,No,Yes
+PRJ000006,CMP36064,Matrix Data Sync Nexus,2021-12-24,,Active,Employee Onboarding,9,638985,1273359,199.3,Legal & Compliance,EY,Singapore,Healthcare & Pharmaceuticals,7323,No,Yes
+PRJ000007,CMP51057,Helios Process Reengineering Initiative,2021-11-20,2022-08-27,Completed,Report Generation,78,679342,796551,117.3,Information Technology,Infosys,Vietnam,Healthcare & Pharmaceuticals,74542,Yes,Yes
+PRJ000008,CMP20884,Vanguard Process Reengineering Core,2025-09-05,2026-09-18,Completed,Inventory Management,38,549706,900049,163.7,Information Technology,Tech Mahindra,Germany,Nonprofit & NGO,80558,No,Yes
+PRJ000009,CMP19428,Vertex Task Automation Solutions,2018-11-04,2019-06-19,Completed,System Integration,47,177083,286435,161.8,Supply Chain & Logistics,Cognizant,Australia,Government & Public Sector,48608,Yes,Yes
+PRJ000010,CMP58229,Nova Data Sync Project,2020-12-24,2021-11-27,Completed,Claims Processing,43,451114,708504,157.1,Information Technology,Wipro,Australia,Nonprofit & NGO,18208,Yes,No
+PRJ000011,CMP81924,Krypton Intelligence Flow Project,2020-03-20,2020-06-15,Completed,Employee Onboarding,69,503534,905242,179.8,Sales & Marketing,Tech Mahindra,Australia,Energy & Utilities,72557,No,Yes
+PRJ000012,CMP34548,Matrix Process Reengineering Initiative,2018-08-23,,On Hold,Chatbot Deployment,66,523864,832823,159,Finance & Accounting,Capgemini,South Africa,Telecommunications,25267,Yes,No
+PRJ000013,CMP74221,Sentinel Interface Link Optimizer,2021-12-13,2022-05-21,Completed,Customer Onboarding,37,551427,994058,180.3,Legal & Compliance,Cognizant,Brazil,Retail & E-commerce,30244,Yes,Yes
+PRJ000014,CMP54713,Apex Task Automation System,2022-09-17,2023-03-02,Completed,Email Automation,71,597108,1224211,205,Sales & Marketing,Infosys,Canada,Government & Public Sector,18666,Yes,No
+PRJ000015,CMP98661,Nova Digital Transformation Core,2023-09-27,2024-07-06,Completed,Customer Onboarding,11,237716,308805,129.9,Customer Support,Deloitte,France,Transportation & Logistics,37990,Yes,Yes
+PRJ000016,CMP89561,Matrix Task Automation System,2018-06-15,2018-12-18,Completed,Data Entry,27,395275,591006,149.5,Operations,Accenture,Singapore,Manufacturing,37314,No,Yes
+PRJ000017,CMP57529,Atlas System Integration Solutions,2024-01-16,2024-10-20,Completed,Inventory Management,76,127523,40975,32.1,Information Technology,Infosys,France,Transportation & Logistics,4055,Yes,Yes
+PRJ000018,CMP80438,Nova RPA Deployment Platform,2019-04-21,2019-11-24,Completed,Employee Onboarding,27,465234,462609,99.4,Customer Support,PwC,Japan,Telecommunications,59469,Yes,No
+PRJ000019,CMP38138,Delta System Integration Engine,2021-06-15,,Planning,Invoice Processing,69,369571,462112,125,Customer Onboarding,Capgemini,South Africa,Retail & E-commerce,39378,Yes,Yes
+PRJ000020,CMP68523,Fusion RPA Deployment Suite,2020-04-23,2021-07-14,Completed,System Integration,19,493644,583558,118.2,Content Moderation,Cognizant,United States,Energy & Utilities,11321,No,No
+PRJ000021,CMP97495,Helios Process Agent Solutions,2023-01-12,,Active,Data Entry,18,643754,310377,48.2,Sales & Marketing,Deloitte,France,Manufacturing,28228,Yes,Yes
+PRJ000022,CMP50223,Prism Mechanized Stream Integrator,2024-02-07,2025-04-20,Completed,Email Automation,43,422556,362314,85.7,Information Technology,Wipro,Germany,Mining & Metals,2671,Yes,No
+PRJ000023,CMP99853,Fusion Intelligence Flow Framework,2020-12-24,2022-03-16,Completed,System Integration,11,401034,716400,178.6,Legal & Compliance,Deloitte,Canada,Banking & Financial Services,47202,No,Yes
+PRJ000024,CMP90697,Delta Cognitive Stream Integrator,2018-12-05,,Active,Report Generation,55,13423,15866,118.2,Legal & Compliance,Infosys,Japan,Healthcare & Pharmaceuticals,41958,Yes,Yes
+PRJ000025,CMP90613,Atlas RPA Deployment Core,2019-06-06,,Planning,Data Entry,16,660385,396883,60.1,Human Resources,EXL Service,Canada,Energy & Utilities,40046,Yes,Yes
+PRJ000026,CMP86494,Helios Data Pipeline Optimizer,2020-04-09,2021-02-10,Completed,Chatbot Deployment,18,286477,125040,43.6,Finance & Accounting,Infosys,Canada,Nonprofit & NGO,4907,Yes,No
+PRJ000027,CMP98346,Titan Process Agent Phase II,2020-08-02,,Planning,Invoice Processing,10,43354,34408,79.4,Legal & Compliance,Wipro,Australia,Manufacturing,29390,No,Yes
+PRJ000028,CMP60569,Echo Task Automation Engine,2018-01-05,2018-09-14,Completed,Inventory Management,22,593024,261155,44,Sales & Marketing,EXL Service,Brazil,Mining & Metals,57740,No,No
+PRJ000029,CMP74241,Atlas Automation Suite,2020-11-17,,Planning,Customer Onboarding,5,667048,1294405,194,Supply Chain & Logistics,EY,India,Retail & E-commerce,3433,Yes,No
+PRJ000030,CMP83613,Aura Process Reengineering Platform,2024-06-23,2025-06-13,Completed,Employee Onboarding,78,641294,594920,92.8,Customer Onboarding,Infosys,France,Energy & Utilities,30457,Yes,Yes
+PRJ000031,CMP87036,Sierra Workflow Optimization Framework,2025-08-17,2026-10-09,Completed,Invoice Processing,13,566278,1070195,189,Sales & Marketing,EY,Canada,Government & Public Sector,58813,Yes,No
+PRJ000032,CMP67027,Horizon Interface Link Solutions,2020-10-27,,Active,Inventory Management,57,720004,1506335,209.2,Information Technology,Genpact,United States,Government & Public Sector,78736,Yes,Yes
+PRJ000033,CMP95372,Sierra Interface Link Optimizer,2024-04-26,,Planning,Chatbot Deployment,73,164396,134445,81.8,Sales & Marketing,EY,India,Government & Public Sector,2858,Yes,Yes
+PRJ000034,CMP44394,Sentinel Data Pipeline Optimizer,2024-09-21,2025-08-03,Completed,Chatbot Deployment,33,753879,1320457,175.2,Customer Onboarding,Accenture,Singapore,Telecommunications,15095,Yes,Yes
+PRJ000035,CMP86704,Matrix Operations Sync Solutions,2020-08-20,,Active,Data Entry,58,498665,795706,159.6,Customer Support,Tech Mahindra,Brazil,Energy & Utilities,4869,Yes,No
+PRJ000036,CMP67451,Fusion Data Pipeline Suite,2018-11-26,2020-01-13,Completed,Data Entry,72,381408,793216,208,Legal & Compliance,PwC,Singapore,Banking & Financial Services,30545,Yes,No
+PRJ000037,CMP82883,Apex Interface Link Engine,2022-06-15,2023-05-18,Completed,Email Automation,63,525295,670567,127.7,Legal & Compliance,Genpact,Canada,Banking & Financial Services,29234,Yes,Yes
+PRJ000038,CMP80532,Pulse Process Agent Core,2018-02-19,,Active,Claims Processing,37,401614,396232,98.7,Customer Support,Cognizant,Singapore,Nonprofit & NGO,61247,Yes,Yes
+PRJ000039,CMP61629,Matrix Process Reengineering Solutions,2023-03-02,2024-05-21,Completed,Claims Processing,68,534781,791728,148,Operations,EXL Service,India,Retail & E-commerce,30238,Yes,Yes
+PRJ000040,CMP58868,Aura Process Agent Solutions,2019-01-17,2020-01-06,Completed,Data Entry,44,311470,638611,205,Customer Support,Deloitte,United Kingdom,Government & Public Sector,22163,Yes,Yes
+PRJ000041,CMP21446,Fusion Process Reengineering Engine,2025-05-19,2026-08-10,Completed,Employee Onboarding,62,703662,1138361,161.8,Sales & Marketing,Accenture,India,Energy & Utilities,4531,Yes,No
+PRJ000042,CMP11946,Vanguard Data Sync Platform,2024-03-24,2025-06-14,Completed,Inventory Management,7,715058,1410390,197.2,Human Resources,Cyient,South Africa,Nonprofit & NGO,37837,Yes,Yes
+PRJ000043,CMP16047,Sierra Process Agent Suite,2019-09-02,2020-10-20,Completed,Chatbot Deployment,4,650649,916125,140.8,Customer Onboarding,Genpact,United States,Healthcare & Pharmaceuticals,22837,Yes,Yes
+PRJ000044,CMP56148,Delta Automation Integrator,2020-03-09,2021-04-14,Completed,Customer Onboarding,31,301312,116249,38.6,Legal & Compliance,EXL Service,Australia,Nonprofit & NGO,44099,Yes,Yes
+PRJ000045,CMP23418,Sierra Mechanized Stream Nexus,2023-04-12,,Planning,Employee Onboarding,27,670203,254682,38,Operations,Wipro,Canada,Banking & Financial Services,52770,Yes,No
+PRJ000046,CMP66353,Prism RPA Deployment Framework,2024-09-26,2025-12-09,Completed,Email Automation,46,559297,1048596,187.5,Operations,PwC,Germany,Retail & E-commerce,58652,Yes,Yes
+PRJ000047,CMP24668,Prism Process Reengineering Suite,2025-03-08,2026-05-24,Completed,Report Generation,42,61416,71900,117.1,Content Moderation,EY,Vietnam,Healthcare & Pharmaceuticals,27667,Yes,Yes
+PRJ000048,CMP28327,Fusion Automation System,2020-10-04,2021-08-22,Completed,System Integration,15,62432,41007,65.7,Content Moderation,Genpact,Japan,Nonprofit & NGO,12876,No,Yes
+PRJ000049,CMP24466,Delta Digital Transformation Engine,2018-03-22,2018-11-12,Completed,Employee Onboarding,21,226900,151118,66.6,Customer Support,Infosys,France,Retail & E-commerce,61209,Yes,Yes
+PRJ000050,CMP60798,Phoenix Robotic Controller System,2024-09-21,2025-08-21,Completed,Chatbot Deployment,44,728613,293184,40.2,Customer Onboarding,Genpact,Australia,Telecommunications,8183,No,No
+PRJ000051,CMP39214,Aura Interface Link Phase II,2021-03-04,,Planning,Employee Onboarding,43,532330,521203,97.9,Operations,Cyient,United States,Transportation & Logistics,6906,Yes,No
+PRJ000052,CMP45565,Krypton Task Automation System,2019-12-22,,Active,Chatbot Deployment,80,207042,360995,174.4,Information Technology,Cyient,Japan,Government & Public Sector,52170,No,No
+PRJ000053,CMP42928,Titan Robotic Controller System,2018-04-16,2019-06-28,Completed,Employee Onboarding,7,344454,545476,158.4,Customer Support,EXL Service,Australia,Government & Public Sector,68273,Yes,Yes
+PRJ000054,CMP10566,Prism Process Reengineering Solutions,2024-01-21,2024-06-03,Completed,Chatbot Deployment,18,250578,292728,116.8,Legal & Compliance,Cyient,Australia,Energy & Utilities,30114,Yes,Yes
+PRJ000055,CMP90357,Matrix Mechanized Stream System,2019-03-19,2019-07-31,Completed,Email Automation,71,602361,451203,74.9,Information Technology,Genpact,Australia,Government & Public Sector,28187,No,Yes
+PRJ000056,CMP90673,Delta Cognitive Stream Core,2024-11-06,2025-07-30,Completed,Invoice Processing,74,88438,143852,162.7,Finance & Accounting,Tech Mahindra,Brazil,Nonprofit & NGO,8091,Yes,Yes
+PRJ000057,CMP14367,Horizon Operations Sync v3,2025-09-06,2026-11-01,Completed,Chatbot Deployment,22,65146,112511,172.7,Information Technology,Wipro,Germany,Manufacturing,36536,No,No
+PRJ000058,CMP37904,Echo Data Sync Optimizer,2018-01-07,2018-11-02,Completed,Inventory Management,78,25250,41907,166,Supply Chain & Logistics,PwC,Brazil,Transportation & Logistics,6021,No,Yes
+PRJ000059,CMP20033,Zenith Data Pipeline Solutions,2020-04-07,2020-12-09,Completed,Claims Processing,19,292192,411210,140.7,Customer Support,Genpact,Brazil,Mining & Metals,82964,No,No
+PRJ000060,CMP66103,Pulse Process Reengineering Solutions,2023-12-01,,Active,Claims Processing,30,427443,503037,117.7,Operations,Capgemini,United States,Government & Public Sector,35564,No,Yes
+PRJ000061,CMP30716,Prism Cognitive Stream Nexus,2018-04-21,2018-09-29,Completed,Inventory Management,21,467052,554965,118.8,Sales & Marketing,Cyient,United Kingdom,Retail & E-commerce,22635,Yes,No
+PRJ000062,CMP44770,Krypton Operations Sync Core,2025-08-17,2026-10-31,Completed,Report Generation,34,489593,225626,46.1,Supply Chain & Logistics,Genpact,Brazil,Government & Public Sector,81193,Yes,No
+PRJ000063,CMP20471,Aura Intelligence Flow Solutions,2023-07-01,2024-08-21,Completed,Customer Onboarding,67,169388,213968,126.3,Customer Support,Infosys,Japan,Mining & Metals,83753,No,Yes
+PRJ000064,CMP11338,Delta Robotic Controller Suite,2021-10-09,2022-11-29,Completed,System Integration,35,305686,624741,204.4,Customer Support,EY,United Kingdom,Nonprofit & NGO,42903,Yes,Yes
+PRJ000065,CMP60024,Aura Data Sync Nexus,2023-02-06,2024-04-06,Completed,Chatbot Deployment,5,271616,481544,177.3,Operations,Tech Mahindra,Canada,Transportation & Logistics,1930,No,Yes
+PRJ000066,CMP24334,Phoenix RPA Deployment Project,2018-01-08,,Active,System Integration,62,709449,522927,73.7,Customer Support,Deloitte,France,Manufacturing,42756,Yes,No
+PRJ000067,CMP31353,Nova RPA Deployment Integrator,2019-07-25,2020-07-25,Completed,Inventory Management,11,216696,81666,37.7,Finance & Accounting,PwC,Japan,Telecommunications,47189,Yes,No
+PRJ000068,CMP17606,Matrix RPA Deployment Integrator,2022-05-10,2023-01-10,Completed,System Integration,66,100437,205891,205,Supply Chain & Logistics,Infosys,United Kingdom,Manufacturing,84274,Yes,No
+PRJ000069,CMP16927,Echo Cognitive Stream Integrator,2020-01-19,2020-11-29,Completed,System Integration,36,287646,319601,111.1,Information Technology,Accenture,India,Transportation & Logistics,25826,Yes,Yes
+PRJ000070,CMP53409,Core Interface Link Nexus,2018-07-18,,On Hold,Employee Onboarding,62,298562,513866,172.1,Customer Support,EY,South Africa,Retail & E-commerce,63781,No,Yes
+PRJ000071,CMP80889,Helios Automation Integrator,2023-02-11,2023-08-31,Completed,Inventory Management,39,358175,112322,31.4,Human Resources,Tech Mahindra,France,Telecommunications,44235,Yes,Yes
+PRJ000072,CMP58651,Apex Task Automation Project,2025-03-01,2025-09-25,Completed,System Integration,26,71229,136341,191.4,Information Technology,Wipro,South Africa,Nonprofit & NGO,5634,Yes,Yes
+PRJ000073,CMP50942,Synapse Data Sync Optimizer,2022-09-08,,Planning,Customer Onboarding,29,593758,732074,123.3,Information Technology,EXL Service,United Kingdom,Nonprofit & NGO,20742,No,Yes
+PRJ000074,CMP36290,Echo Data Sync v3,2020-12-26,,Active,Invoice Processing,37,503599,936142,185.9,Legal & Compliance,Cognizant,South Africa,Telecommunications,39153,Yes,Yes
+PRJ000075,CMP60228,Titan Intelligence Flow Suite,2019-07-02,2019-09-15,Completed,Customer Onboarding,15,428608,145445,33.9,Content Moderation,Genpact,Australia,Telecommunications,76396,Yes,No
+PRJ000076,CMP19818,Atlas Process Agent Project,2023-03-17,2023-09-02,Completed,Chatbot Deployment,50,680910,830755,122,Operations,Tech Mahindra,Canada,Manufacturing,47618,Yes,Yes
+PRJ000077,CMP49089,Orbit Operations Sync Engine,2022-12-14,2024-01-01,Completed,Employee Onboarding,12,138518,160641,116,Customer Support,Infosys,France,Healthcare & Pharmaceuticals,57652,Yes,Yes
+PRJ000078,CMP55385,Apex Process Agent Core,2022-05-18,,Active,Inventory Management,68,718797,978860,136.2,Human Resources,Capgemini,South Africa,Energy & Utilities,2302,Yes,Yes
+PRJ000079,CMP63934,Vanguard Mechanized Stream Initiative,2024-07-03,2024-09-22,Completed,Report Generation,46,611438,844871,138.2,Legal & Compliance,EY,India,Manufacturing,42995,Yes,No
+PRJ000080,CMP15175,Pulse Robotic Controller Optimizer,2023-04-11,,Planning,Email Automation,23,272497,339189,124.5,Human Resources,Wipro,Germany,Manufacturing,29957,Yes,No
+PRJ000081,CMP12473,Fusion Cognitive Stream Phase II,2024-04-02,,Planning,Chatbot Deployment,76,591304,209625,35.5,Content Moderation,EXL Service,United States,Manufacturing,44044,No,Yes
+PRJ000082,CMP74740,Vertex Process Reengineering Optimizer,2024-05-08,2024-11-15,Completed,Chatbot Deployment,35,309141,469734,151.9,Information Technology,Capgemini,Canada,Telecommunications,37542,Yes,Yes
+PRJ000083,CMP34509,Phoenix Interface Link Optimizer,2024-07-25,2025-06-03,Completed,Chatbot Deployment,15,278586,208018,74.7,Finance & Accounting,EY,Singapore,Banking & Financial Services,41044,Yes,No
+PRJ000084,CMP42253,Fusion Automation Initiative,2019-06-23,,On Hold,Customer Onboarding,3,91692,149438,163,Customer Onboarding,Capgemini,France,Energy & Utilities,34507,No,Yes
+PRJ000085,CMP33675,Sierra RPA Deployment Suite,2023-05-16,2024-06-04,Completed,Data Entry,85,687245,852142,124,Customer Support,Accenture,France,Mining & Metals,72587,Yes,No
+PRJ000086,CMP54756,Helios RPA Deployment System,2018-09-13,2019-06-18,Completed,Claims Processing,33,246686,328157,133,Content Moderation,Accenture,United States,Retail & E-commerce,69894,No,Yes
+PRJ000087,CMP69044,Orbit Automation Project,2018-01-13,2018-06-09,Completed,Employee Onboarding,43,400177,282279,70.5,Supply Chain & Logistics,Tech Mahindra,Singapore,Telecommunications,30731,No,Yes
+PRJ000088,CMP69637,Orbit Process Reengineering Framework,2021-03-26,,Planning,System Integration,58,162149,274159,169.1,Supply Chain & Logistics,Capgemini,Singapore,Transportation & Logistics,54311,Yes,Yes
+PRJ000089,CMP43114,Quantum Data Sync Phase II,2023-04-21,2024-02-15,Completed,Invoice Processing,62,647156,1340343,207.1,Finance & Accounting,EY,Canada,Manufacturing,7145,No,No
+PRJ000090,CMP90853,Aura Task Automation Core,2022-12-13,,Planning,Claims Processing,7,214348,275978,128.8,Content Moderation,Wipro,Canada,Retail & E-commerce,41715,No,Yes
+PRJ000091,CMP12667,Sentinel Process Reengineering Platform,2020-07-13,2021-09-10,Completed,Inventory Management,82,656462,1131055,172.3,Finance & Accounting,Accenture,Germany,Telecommunications,24145,Yes,Yes
+PRJ000092,CMP13357,Quantum Robotic Controller System,2023-03-15,2023-09-23,Completed,Email Automation,10,673543,552790,82.1,Supply Chain & Logistics,Wipro,South Africa,Energy & Utilities,22856,No,Yes
+PRJ000093,CMP30345,Echo Data Pipeline Project,2018-07-09,2019-08-04,Completed,Customer Onboarding,80,730769,502783,68.8,Customer Support,PwC,Vietnam,Healthcare & Pharmaceuticals,63222,Yes,Yes
+PRJ000094,CMP90634,Orbit Data Pipeline Suite,2025-02-02,2025-07-31,Completed,Employee Onboarding,55,578485,289788,50.1,Customer Support,Genpact,Canada,Transportation & Logistics,12967,Yes,Yes
+PRJ000095,CMP10112,Matrix Robotic Controller Integrator,2021-05-19,2022-07-18,Completed,Inventory Management,20,548086,1099580,200.6,Legal & Compliance,Accenture,Singapore,Healthcare & Pharmaceuticals,16821,No,Yes
+PRJ000096,CMP86646,Echo Process Agent Phase II,2022-05-07,2023-07-08,Completed,System Integration,61,134502,185772,138.1,Customer Onboarding,PwC,United States,Manufacturing,80235,No,Yes
+PRJ000097,CMP13430,Atlas Process Reengineering Nexus,2020-01-15,2020-04-14,Completed,Email Automation,10,500629,560402,111.9,Content Moderation,Accenture,Singapore,Nonprofit & NGO,45244,No,Yes
+PRJ000098,CMP69727,Fusion Data Sync v3,2025-07-06,2026-02-20,Completed,Inventory Management,64,748156,1538183,205.6,Supply Chain & Logistics,Tech Mahindra,Brazil,Telecommunications,5859,No,Yes
+PRJ000099,CMP28978,Delta Workflow Optimization Engine,2018-09-16,2019-04-13,Completed,Email Automation,3,600606,628387,104.6,Legal & Compliance,Infosys,Australia,Manufacturing,54978,Yes,Yes
+PRJ000100,CMP57145,Atlas Workflow Optimization Project,2023-08-15,2024-10-08,Completed,Chatbot Deployment,31,679816,246888,36.3,Finance & Accounting,EXL Service,Vietnam,Government & Public Sector,31061,No,No
+PRJ000101,CMP87144,Vertex Automation Platform,2020-01-23,,Active,System Integration,13,525504,690176,131.3,Operations,Infosys,Canada,Retail & E-commerce,50647,No,No
+PRJ000102,CMP41171,Sierra Interface Link Integrator,2019-02-11,,Active,Data Entry,72,551059,728268,132.2,Content Moderation,EXL Service,Australia,Retail & E-commerce,6144,No,No
+PRJ000103,CMP75684,Helios Cognitive Stream Solutions,2019-03-07,2019-12-07,Completed,Employee Onboarding,44,28700,46442,161.8,Supply Chain & Logistics,EY,Brazil,Banking & Financial Services,49187,Yes,Yes
+PRJ000104,CMP16629,Nova Task Automation Integrator,2021-07-23,2021-12-26,Completed,Report Generation,78,212939,341911,160.6,Sales & Marketing,Genpact,United Kingdom,Retail & E-commerce,9226,No,Yes
+PRJ000105,CMP29219,Orbit Process Agent Optimizer,2022-05-06,2023-04-22,Completed,System Integration,22,38866,45853,118,Content Moderation,EY,Singapore,Retail & E-commerce,69471,No,Yes
+PRJ000106,CMP33536,Matrix Robotic Controller Nexus,2020-12-22,2021-11-28,Completed,Inventory Management,83,358006,744035,207.8,Operations,Capgemini,Brazil,Government & Public Sector,24685,Yes,Yes
+PRJ000107,CMP18177,Echo Operations Sync Framework,2021-02-13,,Planning,Customer Onboarding,53,60005,55193,92,Customer Onboarding,Accenture,United Kingdom,Mining & Metals,33437,Yes,Yes
+PRJ000108,CMP58465,Apex Robotic Controller Optimizer,2018-10-05,2019-11-11,Completed,Chatbot Deployment,61,557601,696602,124.9,Content Moderation,Accenture,Vietnam,Government & Public Sector,67822,Yes,Yes
+PRJ000109,CMP46475,Echo Robotic Controller Framework,2020-07-16,2021-07-30,Completed,System Integration,43,661864,631714,95.4,Human Resources,Wipro,Singapore,Transportation & Logistics,58768,No,Yes
+PRJ000110,CMP30607,Sierra Automation Phase II,2020-03-01,2020-08-03,Completed,Email Automation,18,284953,456286,160.1,Customer Onboarding,Cyient,Vietnam,Nonprofit & NGO,34354,No,No
+PRJ000111,CMP46683,Orbit System Integration Initiative,2023-08-09,,Active,Customer Onboarding,36,318055,309162,97.2,Legal & Compliance,Accenture,United States,Banking & Financial Services,40774,No,Yes
+PRJ000112,CMP95021,Prism Task Automation Engine,2023-05-05,,Planning,Chatbot Deployment,77,739501,1009764,136.5,Finance & Accounting,EY,United Kingdom,Transportation & Logistics,28222,Yes,Yes
+PRJ000113,CMP70889,Apex Intelligence Flow Core,2024-11-15,2026-02-13,Completed,Chatbot Deployment,68,234116,254886,108.9,Sales & Marketing,Cognizant,United Kingdom,Healthcare & Pharmaceuticals,16345,Yes,Yes
+PRJ000114,CMP89329,Apex System Integration Engine,2020-03-16,,On Hold,Data Entry,28,632594,414156,65.5,Legal & Compliance,Infosys,Germany,Banking & Financial Services,54744,Yes,Yes
+PRJ000115,CMP55829,Aura Intelligence Flow Suite,2021-01-13,,Active,Invoice Processing,13,605723,300204,49.6,Supply Chain & Logistics,Genpact,Brazil,Telecommunications,84117,Yes,No
+PRJ000116,CMP31194,Delta Automation Suite,2019-08-24,2020-03-06,Completed,Customer Onboarding,46,310736,393028,126.5,Content Moderation,Infosys,Canada,Transportation & Logistics,21220,No,Yes
+PRJ000117,CMP61818,Fusion Robotic Controller Integrator,2025-10-01,,Active,Chatbot Deployment,11,286464,371677,129.7,Customer Onboarding,Tech Mahindra,United Kingdom,Transportation & Logistics,10844,No,No
+PRJ000118,CMP27813,Vanguard Digital Transformation Integrator,2024-05-05,2025-07-03,Completed,Report Generation,63,396316,197671,49.9,Supply Chain & Logistics,Tech Mahindra,France,Mining & Metals,53525,No,Yes
+PRJ000119,CMP97028,Synapse Data Sync Initiative,2020-08-14,2021-10-18,Completed,Chatbot Deployment,58,404720,211928,52.4,Human Resources,EXL Service,Canada,Manufacturing,1935,Yes,No
+PRJ000120,CMP28295,Horizon Workflow Optimization Nexus,2024-03-13,2024-08-13,Completed,Claims Processing,10,577491,558527,96.7,Content Moderation,PwC,South Africa,Manufacturing,41190,Yes,Yes
+PRJ000121,CMP33565,Titan Automation Initiative,2023-08-15,,Planning,Email Automation,45,390928,548457,140.3,Customer Onboarding,Tech Mahindra,Vietnam,Telecommunications,10577,Yes,No
+PRJ000122,CMP48158,Prism Robotic Controller Solutions,2022-10-23,,Planning,Data Entry,83,516478,1077448,208.6,Supply Chain & Logistics,EY,United States,Government & Public Sector,24351,Yes,No
+PRJ000123,CMP92521,Pulse Process Agent Suite,2020-12-25,2022-02-04,Completed,Inventory Management,85,328002,266540,81.3,Operations,EY,Singapore,Government & Public Sector,13484,No,Yes
+PRJ000124,CMP64465,Delta Intelligence Flow Project,2025-04-24,2026-02-02,Completed,Customer Onboarding,41,734829,912747,124.2,Legal & Compliance,Genpact,United States,Manufacturing,13707,Yes,No
+PRJ000125,CMP29897,Pulse RPA Deployment Optimizer,2018-06-08,,Planning,Report Generation,80,700737,855882,122.1,Customer Onboarding,Tech Mahindra,India,Healthcare & Pharmaceuticals,4542,No,Yes
+PRJ000126,CMP27421,Titan System Integration Suite,2018-02-05,2018-10-12,Completed,Email Automation,81,673154,1218699,181,Content Moderation,PwC,India,Banking & Financial Services,2190,Yes,Yes
+PRJ000127,CMP60231,Titan Digital Transformation Platform,2025-12-09,,Planning,Inventory Management,41,294542,585659,198.8,Content Moderation,Genpact,India,Nonprofit & NGO,42611,No,Yes
+PRJ000128,CMP99986,Prism System Integration Framework,2024-03-26,,Planning,Report Generation,37,196432,408504,208,Customer Support,Accenture,South Africa,Retail & E-commerce,9313,Yes,No
+PRJ000129,CMP10706,Titan Mechanized Stream Optimizer,2024-12-11,2025-05-08,Completed,Inventory Management,35,651533,705144,108.2,Legal & Compliance,Genpact,Brazil,Banking & Financial Services,41003,No,No
+PRJ000130,CMP36534,Horizon System Integration Framework,2019-07-20,2020-09-07,Completed,System Integration,21,284357,419888,147.7,Information Technology,Capgemini,Australia,Government & Public Sector,44067,Yes,Yes
+PRJ000131,CMP81460,Vanguard System Integration System,2019-04-11,2019-11-06,Completed,Invoice Processing,13,585517,1219097,208.2,Legal & Compliance,EXL Service,Singapore,Transportation & Logistics,53509,Yes,No
+PRJ000132,CMP37586,Helios Workflow Optimization Engine,2025-09-07,,Planning,Invoice Processing,81,482011,861896,178.8,Finance & Accounting,Accenture,Singapore,Transportation & Logistics,51826,No,No
+PRJ000133,CMP46804,Matrix Digital Transformation Framework,2022-09-08,,On Hold,Email Automation,34,389793,601566,154.3,Supply Chain & Logistics,EXL Service,India,Energy & Utilities,50695,No,Yes
+PRJ000134,CMP20352,Apex Digital Transformation v3,2021-10-18,,Planning,Employee Onboarding,19,78669,75555,96,Information Technology,Tech Mahindra,Singapore,Telecommunications,47151,Yes,Yes
+PRJ000135,CMP63827,Vertex Robotic Controller v3,2019-01-15,2020-01-13,Completed,Invoice Processing,83,578894,519878,89.8,Human Resources,Cognizant,South Africa,Energy & Utilities,71192,Yes,Yes
+PRJ000136,CMP80685,Titan Process Agent Optimizer,2019-05-08,2020-04-21,Completed,Invoice Processing,12,396283,548325,138.4,Operations,EY,Japan,Telecommunications,25979,Yes,No
+PRJ000137,CMP85740,Aura Robotic Controller Phase II,2023-08-23,,On Hold,Employee Onboarding,31,36806,29246,79.5,Human Resources,EY,Japan,Nonprofit & NGO,84867,No,Yes
+PRJ000138,CMP19766,Krypton Workflow Optimization Project,2023-12-10,2024-10-27,Completed,Claims Processing,74,58065,112914,194.5,Human Resources,Infosys,Australia,Retail & E-commerce,7267,Yes,Yes
+PRJ000139,CMP84537,Phoenix Robotic Controller Solutions,2022-01-06,2022-08-03,Completed,Invoice Processing,87,161788,337512,208.6,Supply Chain & Logistics,Genpact,Australia,Energy & Utilities,15510,No,Yes
+PRJ000140,CMP33455,Matrix RPA Deployment Engine,2019-10-05,2020-05-07,Completed,System Integration,46,166501,270890,162.7,Supply Chain & Logistics,PwC,South Africa,Energy & Utilities,21009,No,Yes
+PRJ000141,CMP75746,Sentinel Data Sync System,2019-10-12,2020-03-30,Completed,Claims Processing,36,50686,91202,179.9,Human Resources,EY,Japan,Energy & Utilities,57929,Yes,No
+PRJ000142,CMP67935,Orbit Task Automation Suite,2021-06-06,2022-06-04,Completed,System Integration,72,12335,11416,92.5,Sales & Marketing,Deloitte,France,Banking & Financial Services,29949,Yes,No
+PRJ000143,CMP10969,Quantum Process Reengineering Integrator,2024-11-03,2025-07-21,Completed,Report Generation,37,487206,454478,93.3,Sales & Marketing,Cognizant,Japan,Nonprofit & NGO,42664,Yes,No
+PRJ000144,CMP66355,Krypton Robotic Controller Integrator,2018-10-21,,Planning,Customer Onboarding,44,24199,44695,184.7,Customer Support,Genpact,South Africa,Government & Public Sector,34776,Yes,Yes
+PRJ000145,CMP59226,Orbit Data Pipeline Suite,2018-08-26,2019-02-22,Completed,System Integration,78,184267,329986,179.1,Operations,Tech Mahindra,Singapore,Transportation & Logistics,63264,Yes,Yes
+PRJ000146,CMP28875,Titan Cognitive Stream Nexus,2023-02-18,2023-09-16,Completed,Employee Onboarding,73,20326,8205,40.4,Human Resources,EY,India,Retail & E-commerce,4054,Yes,Yes
+PRJ000147,CMP21204,Orbit Data Sync Project,2022-04-18,,On Hold,Data Entry,16,17636,14779,83.8,Content Moderation,Deloitte,France,Energy & Utilities,36902,Yes,Yes
+PRJ000148,CMP19051,Helios Intelligence Flow Suite,2025-10-28,2026-02-21,Completed,Report Generation,84,27435,51725,188.5,Sales & Marketing,Cognizant,Japan,Banking & Financial Services,20090,No,Yes
+PRJ000149,CMP28219,Nova Data Pipeline Platform,2021-08-06,2022-10-02,Completed,Claims Processing,67,102849,199149,193.6,Legal & Compliance,EY,Japan,Nonprofit & NGO,49802,No,Yes
+PRJ000150,CMP81940,Sentinel RPA Deployment Solutions,2018-07-11,,Active,Inventory Management,35,718781,1450624,201.8,Supply Chain & Logistics,Wipro,United States,Healthcare & Pharmaceuticals,39768,Yes,Yes
+PRJ000151,CMP25496,Echo RPA Deployment Phase II,2024-05-25,2025-04-07,Completed,Employee Onboarding,34,217753,229395,105.3,Sales & Marketing,EY,United States,Healthcare & Pharmaceuticals,55162,No,Yes
+PRJ000152,CMP20029,Matrix Automation Nexus,2025-06-20,2026-04-16,Completed,System Integration,20,371236,688982,185.6,Information Technology,Tech Mahindra,France,Healthcare & Pharmaceuticals,946,No,Yes
+PRJ000153,CMP19701,Zenith Operations Sync Integrator,2022-06-26,2022-12-05,Completed,Email Automation,36,355402,537497,151.2,Customer Support,Capgemini,Vietnam,Mining & Metals,44126,No,Yes
+PRJ000154,CMP39898,Vertex Interface Link Project,2021-03-10,2021-05-21,Completed,Data Entry,44,92283,157568,170.7,Sales & Marketing,Tech Mahindra,France,Energy & Utilities,74948,Yes,Yes
+PRJ000155,CMP41833,Fusion Workflow Optimization System,2022-11-24,2023-12-16,Completed,Chatbot Deployment,83,360299,203018,56.3,Finance & Accounting,Accenture,South Africa,Telecommunications,82775,Yes,No
+PRJ000156,CMP25341,Fusion Data Pipeline Integrator,2025-06-25,2025-11-05,Completed,Report Generation,54,456253,829489,181.8,Content Moderation,Cognizant,Canada,Manufacturing,20058,No,Yes
+PRJ000157,CMP18834,Prism Automation Solutions,2021-12-15,2023-02-03,Completed,Customer Onboarding,50,420837,836847,198.9,Legal & Compliance,Tech Mahindra,France,Healthcare & Pharmaceuticals,26639,Yes,No
+PRJ000158,CMP81717,Atlas Intelligence Flow Engine,2019-09-07,2020-08-16,Completed,Report Generation,84,709413,1399467,197.3,Sales & Marketing,EXL Service,France,Energy & Utilities,24806,No,Yes
+PRJ000159,CMP37562,Helios Data Sync System,2023-04-14,,On Hold,Data Entry,32,95652,31708,33.1,Customer Support,Tech Mahindra,United States,Transportation & Logistics,23019,No,Yes
+PRJ000160,CMP53368,Orbit Operations Sync Optimizer,2018-05-27,2019-03-25,Completed,Email Automation,10,414465,473076,114.1,Legal & Compliance,Infosys,Canada,Banking & Financial Services,78913,Yes,No
+PRJ000161,CMP16974,Matrix Data Sync Project,2021-02-12,,Active,Inventory Management,8,556379,823825,148.1,Content Moderation,Infosys,United Kingdom,Nonprofit & NGO,85033,No,No
+PRJ000162,CMP15866,Nova Robotic Controller Optimizer,2020-04-03,2021-04-12,Completed,Invoice Processing,22,543095,296769,54.6,Legal & Compliance,Deloitte,South Africa,Healthcare & Pharmaceuticals,19078,No,Yes
+PRJ000163,CMP78581,Synapse Mechanized Stream Optimizer,2019-01-10,2019-08-07,Completed,Invoice Processing,6,603683,1034312,171.3,Customer Support,Cyient,Singapore,Nonprofit & NGO,46351,Yes,Yes
+PRJ000164,CMP87931,Core Process Agent Nexus,2023-04-17,2024-03-05,Completed,Chatbot Deployment,38,721646,492845,68.3,Supply Chain & Logistics,Cognizant,United States,Nonprofit & NGO,66991,No,Yes
+PRJ000165,CMP73667,Nova Intelligence Flow Project,2020-12-10,2021-03-02,Completed,Inventory Management,42,323348,544580,168.4,Human Resources,PwC,South Africa,Manufacturing,23079,Yes,Yes
+PRJ000166,CMP25523,Delta Task Automation Initiative,2022-04-04,2022-07-07,Completed,Inventory Management,4,676033,958376,141.8,Content Moderation,Capgemini,Japan,Energy & Utilities,81112,No,Yes
+PRJ000167,CMP99336,Core Operations Sync Core,2023-04-15,,Active,Employee Onboarding,84,730778,957215,131,Sales & Marketing,EY,Singapore,Nonprofit & NGO,3502,Yes,Yes
+PRJ000168,CMP66336,Fusion Intelligence Flow Optimizer,2018-05-07,,Active,Invoice Processing,60,633301,856642,135.3,Finance & Accounting,EXL Service,Singapore,Banking & Financial Services,73657,Yes,Yes
+PRJ000169,CMP55700,Krypton Data Pipeline Nexus,2021-07-14,2022-06-10,Completed,Claims Processing,80,249787,128126,51.3,Human Resources,Infosys,Singapore,Nonprofit & NGO,20250,Yes,No
+PRJ000170,CMP40182,Echo Interface Link Nexus,2018-09-27,,Active,System Integration,5,395548,333104,84.2,Operations,Genpact,Australia,Banking & Financial Services,34692,Yes,Yes
+PRJ000171,CMP65149,Horizon Workflow Optimization Project,2020-08-13,,Planning,Claims Processing,37,633065,1283890,202.8,Content Moderation,Cyient,United States,Transportation & Logistics,64928,Yes,Yes
+PRJ000172,CMP55742,Echo Automation System,2022-10-18,,On Hold,Email Automation,75,258960,292439,112.9,Legal & Compliance,Tech Mahindra,India,Transportation & Logistics,76957,Yes,Yes
+PRJ000173,CMP15687,Orbit Mechanized Stream Optimizer,2018-03-21,2018-08-20,Completed,Invoice Processing,8,287406,333714,116.1,Sales & Marketing,Accenture,Singapore,Mining & Metals,60954,Yes,Yes
+PRJ000174,CMP17693,Aura Operations Sync Nexus,2025-02-01,2026-01-02,Completed,Email Automation,62,224348,140181,62.5,Human Resources,Accenture,Singapore,Energy & Utilities,63874,Yes,Yes
+PRJ000175,CMP72136,Horizon System Integration Project,2020-05-19,,Planning,Data Entry,15,163274,317376,194.4,Content Moderation,EXL Service,France,Government & Public Sector,62012,No,No
+PRJ000176,CMP38570,Krypton Automation Phase II,2023-02-12,2023-07-04,Completed,Claims Processing,65,179592,374549,208.6,Information Technology,Tech Mahindra,United States,Healthcare & Pharmaceuticals,50133,No,Yes
+PRJ000177,CMP63536,Nova Robotic Controller Solutions,2019-07-14,2020-08-23,Completed,Invoice Processing,85,623142,402159,64.5,Customer Onboarding,Infosys,United States,Transportation & Logistics,46466,No,Yes
+PRJ000178,CMP33016,Fusion Mechanized Stream Optimizer,2023-10-02,,Active,Employee Onboarding,40,341414,134888,39.5,Supply Chain & Logistics,Infosys,India,Manufacturing,49061,Yes,Yes
+PRJ000179,CMP60737,Vanguard Digital Transformation Suite,2021-02-03,2022-01-08,Completed,Data Entry,54,266812,524047,196.4,Sales & Marketing,Deloitte,Singapore,Energy & Utilities,7191,Yes,Yes
+PRJ000180,CMP75450,Sentinel Mechanized Stream Project,2025-02-14,,Planning,Customer Onboarding,60,185102,108017,58.4,Customer Support,Tech Mahindra,India,Government & Public Sector,45506,Yes,Yes
+PRJ000181,CMP55490,Helios Task Automation Phase II,2019-07-22,2020-02-29,Completed,Customer Onboarding,82,11450,18111,158.2,Operations,Capgemini,Canada,Transportation & Logistics,77176,No,Yes
+PRJ000182,CMP18754,Core Robotic Controller Phase II,2021-11-17,,Active,System Integration,18,565584,529971,93.7,Finance & Accounting,Deloitte,Vietnam,Healthcare & Pharmaceuticals,60256,No,No
+PRJ000183,CMP99145,Krypton Digital Transformation Nexus,2019-06-12,2019-09-22,Completed,Inventory Management,86,635075,1107835,174.4,Information Technology,Capgemini,Canada,Mining & Metals,9038,Yes,Yes
+PRJ000184,CMP29739,Quantum Data Sync Phase II,2023-08-27,,On Hold,Claims Processing,30,40104,77387,193,Supply Chain & Logistics,Accenture,South Africa,Nonprofit & NGO,4095,Yes,Yes
+PRJ000185,CMP26984,Krypton Robotic Controller Optimizer,2025-04-24,2026-05-06,Completed,Customer Onboarding,77,19706,11658,59.2,Sales & Marketing,Cognizant,Canada,Nonprofit & NGO,54999,Yes,Yes
+PRJ000186,CMP24499,Synapse Operations Sync Suite,2019-06-01,2019-09-12,Completed,Employee Onboarding,81,19371,20175,104.2,Operations,EXL Service,France,Manufacturing,68130,Yes,Yes
+PRJ000187,CMP33901,Delta Digital Transformation System,2025-09-23,2026-07-12,Completed,Customer Onboarding,11,302112,568089,188,Supply Chain & Logistics,EY,Singapore,Telecommunications,85267,Yes,Yes
+PRJ000188,CMP20804,Sierra Digital Transformation v3,2023-04-12,2023-11-24,Completed,Data Entry,4,421661,879024,208.5,Human Resources,Infosys,Australia,Telecommunications,70890,Yes,Yes
+PRJ000189,CMP26509,Echo Mechanized Stream Project,2025-06-01,2026-05-03,Completed,Employee Onboarding,46,330194,354812,107.5,Information Technology,Deloitte,India,Healthcare & Pharmaceuticals,36116,Yes,Yes
+PRJ000190,CMP96697,Prism Data Sync Solutions,2020-11-21,2021-02-10,Completed,Data Entry,77,272966,530392,194.3,Finance & Accounting,Deloitte,Australia,Transportation & Logistics,19998,Yes,Yes
+PRJ000191,CMP59035,Titan Cognitive Stream Integrator,2022-11-28,,On Hold,System Integration,77,413579,194600,47.1,Customer Support,Cyient,United States,Healthcare & Pharmaceuticals,7994,No,No
+PRJ000192,CMP67395,Atlas Robotic Controller Integrator,2022-03-05,2022-08-31,Completed,Data Entry,78,103301,104947,101.6,Supply Chain & Logistics,Genpact,Germany,Nonprofit & NGO,24697,Yes,Yes
+PRJ000193,CMP80234,Core RPA Deployment Core,2024-01-28,2024-08-02,Completed,Invoice Processing,14,378953,420779,111,Customer Onboarding,Genpact,Japan,Energy & Utilities,3113,Yes,Yes
+PRJ000194,CMP89982,Orbit Interface Link Suite,2018-05-25,2019-06-07,Completed,Invoice Processing,76,324606,620870,191.3,Human Resources,Cyient,United States,Manufacturing,52155,Yes,No
+PRJ000195,CMP97827,Vertex Data Pipeline Integrator,2025-06-27,2025-11-23,Completed,Chatbot Deployment,51,468595,306229,65.4,Operations,Tech Mahindra,Germany,Retail & E-commerce,12456,No,Yes
+PRJ000196,CMP35196,Helios Data Sync Framework,2023-07-20,2024-10-18,Completed,Employee Onboarding,53,257659,341971,132.7,Supply Chain & Logistics,Genpact,India,Manufacturing,38762,No,No
+PRJ000197,CMP32758,Fusion Robotic Controller Optimizer,2024-09-28,2025-12-15,Completed,Invoice Processing,23,144694,105631,73,Customer Support,Tech Mahindra,Japan,Transportation & Logistics,14439,Yes,No
+PRJ000198,CMP61068,Synapse Workflow Optimization Platform,2022-08-10,2023-01-23,Completed,Employee Onboarding,37,512117,876832,171.2,Information Technology,EY,Australia,Government & Public Sector,38332,Yes,Yes
+PRJ000199,CMP89983,Synapse Mechanized Stream Platform,2024-07-24,,On Hold,Employee Onboarding,43,735510,286418,38.9,Operations,Infosys,India,Energy & Utilities,63025,Yes,No
+PRJ000200,CMP40626,Prism RPA Deployment Nexus,2023-12-16,2024-03-11,Completed,Chatbot Deployment,36,152583,106619,69.9,Customer Onboarding,Wipro,Germany,Telecommunications,48028,No,Yes
+PRJ000201,CMP76490,Krypton Process Agent Framework,2018-09-27,2019-07-16,Completed,Claims Processing,55,144951,249213,171.9,Sales & Marketing,Cyient,Singapore,Government & Public Sector,71607,Yes,Yes
+PRJ000202,CMP41194,Horizon Interface Link Platform,2020-12-27,2022-01-07,Completed,Claims Processing,78,368735,750590,203.6,Customer Onboarding,PwC,United States,Banking & Financial Services,37971,Yes,Yes
+PRJ000203,CMP51181,Nova Mechanized Stream Optimizer,2020-12-07,2022-01-17,Completed,Data Entry,67,47962,80154,167.1,Sales & Marketing,Capgemini,United Kingdom,Manufacturing,36682,Yes,No
+PRJ000204,CMP59914,Matrix Digital Transformation Framework,2025-05-08,,On Hold,Report Generation,61,418735,566477,135.3,Supply Chain & Logistics,PwC,Brazil,Mining & Metals,82809,Yes,Yes
+PRJ000205,CMP68263,Pulse Data Pipeline Project,2018-04-17,2018-07-09,Completed,Chatbot Deployment,28,161712,95580,59.1,Legal & Compliance,Cyient,Germany,Manufacturing,6991,Yes,Yes
+PRJ000206,CMP45791,Fusion Digital Transformation Engine,2024-03-17,2025-01-16,Completed,Data Entry,56,549575,424570,77.3,Content Moderation,Accenture,Australia,Nonprofit & NGO,25500,No,Yes
+PRJ000207,CMP98709,Quantum Process Reengineering System,2025-08-01,,Planning,Inventory Management,8,348698,714137,204.8,Sales & Marketing,Deloitte,Canada,Mining & Metals,66281,Yes,No
+PRJ000208,CMP88998,Pulse Operations Sync Initiative,2024-08-15,2025-04-23,Completed,Chatbot Deployment,8,655704,559625,85.3,Information Technology,Deloitte,Japan,Banking & Financial Services,7589,Yes,Yes
+PRJ000209,CMP68974,Phoenix Automation Project,2020-07-02,2021-08-30,Completed,Chatbot Deployment,15,336698,247857,73.6,Customer Support,Accenture,Germany,Mining & Metals,84530,No,Yes
+PRJ000210,CMP28907,Apex Interface Link Integrator,2020-09-28,2021-07-15,Completed,Email Automation,5,377993,120134,31.8,Sales & Marketing,Wipro,India,Banking & Financial Services,22508,No,No
+PRJ000211,CMP79417,Apex Data Sync Suite,2025-04-19,2025-12-26,Completed,Employee Onboarding,40,551968,838950,152,Information Technology,Genpact,Brazil,Mining & Metals,43793,No,Yes
+PRJ000212,CMP77340,Titan RPA Deployment Nexus,2018-04-06,2019-03-04,Completed,Claims Processing,16,88659,88481,99.8,Supply Chain & Logistics,Cyient,United Kingdom,Banking & Financial Services,11758,No,No
+PRJ000213,CMP62401,Prism Task Automation v3,2024-05-15,,Active,Report Generation,64,424544,178953,42.2,Finance & Accounting,EXL Service,South Africa,Retail & E-commerce,9268,No,Yes
+PRJ000214,CMP31810,Aura Process Agent v3,2022-07-20,2023-08-08,Completed,Employee Onboarding,50,633136,1032123,163,Customer Support,EXL Service,United States,Healthcare & Pharmaceuticals,26346,Yes,Yes
+PRJ000215,CMP56559,Vertex Process Agent Project,2019-02-20,,On Hold,Report Generation,16,139780,191654,137.1,Sales & Marketing,Cyient,Canada,Nonprofit & NGO,56301,No,Yes
+PRJ000216,CMP34166,Pulse Interface Link Framework,2023-04-08,2023-11-17,Completed,Employee Onboarding,31,637545,610257,95.7,Information Technology,Wipro,India,Nonprofit & NGO,74977,Yes,Yes
+PRJ000217,CMP43659,Sierra Cognitive Stream Platform,2025-01-17,2025-12-23,Completed,Customer Onboarding,43,256067,404248,157.9,Supply Chain & Logistics,Cognizant,United States,Banking & Financial Services,27934,Yes,Yes
+PRJ000218,CMP93321,Helios Data Pipeline Integrator,2019-03-16,2019-12-16,Completed,Data Entry,35,305930,498712,163,Legal & Compliance,Tech Mahindra,Canada,Nonprofit & NGO,39955,Yes,No
+PRJ000219,CMP97647,Horizon System Integration Solutions,2018-12-06,2019-02-16,Completed,Data Entry,81,588469,282096,47.9,Content Moderation,EXL Service,India,Nonprofit & NGO,78290,Yes,Yes
+PRJ000220,CMP18558,Vanguard Mechanized Stream Platform,2020-02-08,,Active,System Integration,79,418717,496411,118.6,Customer Support,Infosys,Singapore,Nonprofit & NGO,15211,Yes,No
+PRJ000221,CMP84918,Horizon Process Reengineering Solutions,2023-08-03,2024-07-11,Completed,Report Generation,70,142211,68421,48.1,Operations,PwC,South Africa,Energy & Utilities,66064,No,Yes
+PRJ000222,CMP44326,Zenith Digital Transformation v3,2022-01-27,2023-04-15,Completed,Employee Onboarding,20,511963,976321,190.7,Customer Onboarding,Cyient,United Kingdom,Government & Public Sector,6609,Yes,Yes
+PRJ000223,CMP90877,Vertex Process Agent Solutions,2024-11-24,2026-01-06,Completed,Email Automation,4,706787,357010,50.5,Content Moderation,EY,United States,Retail & E-commerce,29904,Yes,No
+PRJ000224,CMP52887,Nova System Integration Integrator,2024-07-19,2025-07-27,Completed,Customer Onboarding,64,419637,728813,173.7,Legal & Compliance,PwC,United States,Healthcare & Pharmaceuticals,57294,No,Yes
+PRJ000225,CMP87408,Horizon Process Agent v3,2020-08-14,2021-07-22,Completed,Employee Onboarding,50,628829,878223,139.7,Customer Support,EY,Japan,Telecommunications,79868,No,No
+PRJ000226,CMP74932,Prism Operations Sync Platform,2023-03-15,2023-08-15,Completed,System Integration,7,715648,735478,102.8,Operations,Infosys,Australia,Energy & Utilities,22939,No,No
+PRJ000227,CMP77761,Matrix RPA Deployment Initiative,2023-09-16,2024-04-19,Completed,Inventory Management,19,593324,551248,92.9,Sales & Marketing,Deloitte,Germany,Banking & Financial Services,38826,Yes,Yes
+PRJ000228,CMP94435,Vertex Cognitive Stream v3,2021-05-21,2022-03-05,Completed,Invoice Processing,74,631749,1114048,176.3,Finance & Accounting,Deloitte,France,Energy & Utilities,2922,No,Yes
+PRJ000229,CMP21358,Prism Task Automation Nexus,2024-05-26,2025-07-16,Completed,Email Automation,9,127366,249347,195.8,Information Technology,Cyient,India,Mining & Metals,48401,No,No
+PRJ000230,CMP73288,Synapse Robotic Controller Suite,2020-01-14,,Active,Employee Onboarding,50,679040,358911,52.9,Legal & Compliance,Accenture,France,Nonprofit & NGO,78792,No,No
+PRJ000231,CMP15478,Helios Data Pipeline Engine,2022-04-28,,Planning,Report Generation,30,674485,1112264,164.9,Sales & Marketing,Tech Mahindra,Germany,Healthcare & Pharmaceuticals,46708,Yes,No
+PRJ000232,CMP81506,Orbit Data Pipeline System,2018-11-02,2019-07-12,Completed,Report Generation,37,625291,638628,102.1,Customer Onboarding,Cyient,India,Mining & Metals,49068,Yes,Yes
+PRJ000233,CMP85559,Delta Automation Core,2022-10-03,2023-05-11,Completed,Employee Onboarding,23,22812,40715,178.5,Operations,Tech Mahindra,United Kingdom,Banking & Financial Services,18443,Yes,Yes
+PRJ000234,CMP79579,Sierra Mechanized Stream v3,2023-01-24,,Planning,Inventory Management,6,591388,1052249,177.9,Content Moderation,Accenture,South Africa,Mining & Metals,47031,Yes,No
+PRJ000235,CMP12201,Matrix RPA Deployment Phase II,2019-06-19,,Planning,Invoice Processing,4,397629,636501,160.1,Sales & Marketing,Infosys,Brazil,Government & Public Sector,44633,Yes,Yes
+PRJ000236,CMP86093,Phoenix Cognitive Stream Platform,2018-10-01,2019-03-28,Completed,Data Entry,76,450689,623778,138.4,Supply Chain & Logistics,Cognizant,Brazil,Transportation & Logistics,21501,Yes,Yes
+PRJ000237,CMP75376,Orbit Data Pipeline Framework,2018-06-04,2018-10-17,Completed,Employee Onboarding,13,345098,648500,187.9,Human Resources,Accenture,Germany,Transportation & Logistics,40485,No,Yes
+PRJ000238,CMP48445,Titan Data Sync Core,2022-07-10,2023-03-22,Completed,Data Entry,82,125960,258895,205.5,Finance & Accounting,Deloitte,Japan,Government & Public Sector,52909,No,Yes
+PRJ000239,CMP86495,Nova Data Pipeline Initiative,2019-11-06,,On Hold,Invoice Processing,74,61539,22415,36.4,Customer Onboarding,Capgemini,United States,Telecommunications,31326,No,Yes
+PRJ000240,CMP89944,Quantum Data Pipeline Optimizer,2019-03-04,,On Hold,Report Generation,22,272602,516697,189.5,Human Resources,PwC,United States,Nonprofit & NGO,26652,Yes,Yes
+PRJ000241,CMP87381,Titan Data Sync Optimizer,2024-08-10,,Planning,Employee Onboarding,68,702701,1312223,186.7,Customer Onboarding,Accenture,Canada,Energy & Utilities,36741,No,No
+PRJ000242,CMP19638,Apex Cognitive Stream Initiative,2022-07-18,2022-12-24,Completed,Chatbot Deployment,44,102089,75904,74.4,Customer Onboarding,Infosys,United Kingdom,Healthcare & Pharmaceuticals,35623,No,Yes
+PRJ000243,CMP68012,Phoenix Digital Transformation Optimizer,2021-05-15,2022-03-29,Completed,Inventory Management,8,620208,1032672,166.5,Information Technology,Genpact,Brazil,Mining & Metals,12735,No,Yes
+PRJ000244,CMP70997,Core Robotic Controller Suite,2018-06-11,2019-06-08,Completed,Customer Onboarding,5,126032,159332,126.4,Operations,Wipro,Germany,Transportation & Logistics,71077,Yes,No
+PRJ000245,CMP59009,Krypton RPA Deployment Framework,2025-09-03,,On Hold,Chatbot Deployment,37,199735,118771,59.5,Human Resources,Genpact,Vietnam,Healthcare & Pharmaceuticals,80814,Yes,Yes
+PRJ000246,CMP52378,Synapse Operations Sync Suite,2021-04-17,2021-06-27,Completed,Report Generation,22,18091,33820,186.9,Human Resources,Infosys,India,Healthcare & Pharmaceuticals,23460,No,No
+PRJ000247,CMP72070,Phoenix Automation Project,2023-11-24,2024-03-04,Completed,Claims Processing,40,464445,820533,176.7,Customer Onboarding,Genpact,Brazil,Energy & Utilities,23629,Yes,Yes
+PRJ000248,CMP98801,Atlas Mechanized Stream Solutions,2018-05-06,2018-07-17,Completed,Employee Onboarding,24,65694,86409,131.5,Information Technology,Infosys,India,Healthcare & Pharmaceuticals,73498,Yes,Yes
+PRJ000249,CMP93849,Synapse Interface Link Suite,2019-05-23,,Planning,Claims Processing,13,721392,954130,132.3,Sales & Marketing,Genpact,Canada,Transportation & Logistics,9932,No,Yes
+PRJ000250,CMP60889,Synapse Data Pipeline Phase II,2019-10-26,2020-01-22,Completed,Data Entry,86,8659,17635,203.7,Content Moderation,EXL Service,France,Retail & E-commerce,83015,No,Yes
+PRJ000251,CMP23765,Horizon Robotic Controller Initiative,2018-08-23,2019-07-23,Completed,Data Entry,41,168125,124157,73.8,Human Resources,Genpact,South Africa,Healthcare & Pharmaceuticals,56922,No,Yes
+PRJ000252,CMP94456,Fusion Robotic Controller Integrator,2024-08-11,2024-12-19,Completed,Claims Processing,62,535899,1039451,194,Supply Chain & Logistics,Cyient,France,Energy & Utilities,6582,Yes,Yes
+PRJ000253,CMP67629,Aura RPA Deployment Optimizer,2022-07-09,,Active,Customer Onboarding,32,264326,476652,180.3,Content Moderation,EY,Singapore,Mining & Metals,60321,No,Yes
+PRJ000254,CMP26585,Echo Cognitive Stream Platform,2024-09-10,,Active,Employee Onboarding,30,238969,393274,164.6,Human Resources,Cognizant,Germany,Government & Public Sector,52263,No,Yes
+PRJ000255,CMP25341,Pulse Intelligence Flow Phase II,2025-02-09,2025-09-17,Completed,System Integration,13,84273,150299,178.3,Human Resources,Wipro,Germany,Transportation & Logistics,46211,No,No
+PRJ000256,CMP83887,Quantum Digital Transformation Integrator,2025-11-12,2026-03-30,Completed,Data Entry,21,199882,273829,137,Information Technology,Deloitte,India,Banking & Financial Services,25931,No,No
+PRJ000257,CMP23827,Sierra Operations Sync Nexus,2021-01-11,2022-03-30,Completed,Customer Onboarding,76,256491,398873,155.5,Supply Chain & Logistics,Cognizant,Germany,Telecommunications,52566,No,Yes
+PRJ000258,CMP31227,Fusion Task Automation Core,2024-01-07,,Planning,Claims Processing,26,695862,1005450,144.5,Legal & Compliance,Tech Mahindra,Germany,Mining & Metals,52162,Yes,Yes
+PRJ000259,CMP56307,Vanguard Workflow Optimization Integrator,2020-06-13,,Active,System Integration,60,287532,164077,57.1,Supply Chain & Logistics,PwC,Vietnam,Transportation & Logistics,44479,Yes,Yes
+PRJ000260,CMP50957,Quantum Mechanized Stream Platform,2018-06-17,,Planning,Claims Processing,9,48032,27504,57.3,Legal & Compliance,Deloitte,United States,Energy & Utilities,26054,Yes,Yes
+PRJ000261,CMP46596,Aura Cognitive Stream Suite,2021-11-27,,Planning,Invoice Processing,74,59730,63906,107,Information Technology,EXL Service,United States,Transportation & Logistics,38420,Yes,Yes
+PRJ000262,CMP17984,Fusion Intelligence Flow Engine,2022-04-01,2022-11-14,Completed,Employee Onboarding,20,430542,858093,199.3,Supply Chain & Logistics,Tech Mahindra,Singapore,Government & Public Sector,36269,Yes,No
+PRJ000263,CMP68021,Sentinel Automation Initiative,2024-12-23,,Planning,Report Generation,42,487973,261630,53.6,Information Technology,Deloitte,Canada,Nonprofit & NGO,36617,Yes,Yes
+PRJ000264,CMP56581,Aura Operations Sync Project,2021-09-12,2022-06-21,Completed,Email Automation,83,503221,495437,98.5,Customer Onboarding,Capgemini,India,Manufacturing,84010,Yes,Yes
+PRJ000265,CMP12561,Delta Cognitive Stream Project,2025-01-10,2026-03-26,Completed,System Integration,3,598220,678054,113.3,Sales & Marketing,Cyient,Vietnam,Transportation & Logistics,38871,Yes,Yes
+PRJ000266,CMP85521,Orbit Cognitive Stream Integrator,2022-02-26,2022-11-05,Completed,Report Generation,35,598468,189657,31.7,Content Moderation,Tech Mahindra,Brazil,Healthcare & Pharmaceuticals,9951,No,Yes
+PRJ000267,CMP14475,Helios Data Sync Nexus,2024-10-03,2024-12-26,Completed,Inventory Management,84,124423,196599,158,Supply Chain & Logistics,Cyient,United Kingdom,Manufacturing,37054,Yes,No
+PRJ000268,CMP50247,Delta Operations Sync Phase II,2019-09-03,,Planning,Email Automation,3,520623,334539,64.3,Human Resources,EXL Service,Canada,Nonprofit & NGO,55783,Yes,Yes
+PRJ000269,CMP19409,Aura System Integration Solutions,2020-06-03,,Planning,Employee Onboarding,23,230878,383206,166,Information Technology,Capgemini,Germany,Transportation & Logistics,20839,Yes,Yes
+PRJ000270,CMP75007,Orbit Process Agent Optimizer,2023-02-19,2023-10-14,Completed,Invoice Processing,82,48832,33229,68,Customer Support,Cyient,Germany,Energy & Utilities,52500,Yes,No
+PRJ000271,CMP40376,Pulse Mechanized Stream Engine,2023-10-23,2024-03-14,Completed,Customer Onboarding,58,465674,929485,199.6,Sales & Marketing,Genpact,Germany,Government & Public Sector,28716,Yes,No
+PRJ000272,CMP59897,Orbit Mechanized Stream Platform,2024-06-15,2025-01-26,Completed,Invoice Processing,31,647094,1264379,195.4,Supply Chain & Logistics,Genpact,United States,Mining & Metals,79303,Yes,Yes
+PRJ000273,CMP76497,Quantum Digital Transformation Framework,2020-10-06,2021-03-13,Completed,Claims Processing,21,105451,156441,148.4,Finance & Accounting,PwC,Vietnam,Energy & Utilities,26832,Yes,No
+PRJ000274,CMP93537,Synapse Cognitive Stream Project,2025-04-11,,Planning,Email Automation,15,194553,268053,137.8,Operations,EXL Service,India,Banking & Financial Services,44837,Yes,Yes
+PRJ000275,CMP83083,Phoenix Data Pipeline Suite,2021-06-12,2021-10-05,Completed,Claims Processing,51,467192,523189,112,Operations,EXL Service,Canada,Energy & Utilities,3103,Yes,No
+PRJ000276,CMP62187,Helios RPA Deployment Nexus,2021-01-14,2021-08-12,Completed,Email Automation,49,363499,681499,187.5,Customer Support,Tech Mahindra,United States,Retail & E-commerce,1434,No,Yes
+PRJ000277,CMP68013,Sentinel Robotic Controller Phase II,2023-10-05,,On Hold,Data Entry,5,204879,209446,102.2,Operations,Cyient,United States,Banking & Financial Services,32829,Yes,Yes
+PRJ000278,CMP98059,Zenith Digital Transformation Solutions,2019-04-22,,On Hold,Employee Onboarding,82,65545,80104,122.2,Content Moderation,Tech Mahindra,United States,Transportation & Logistics,9330,No,No
+PRJ000279,CMP14928,Quantum Operations Sync Core,2018-11-21,2019-05-02,Completed,Email Automation,70,374121,313886,83.9,Human Resources,Tech Mahindra,Germany,Manufacturing,41312,Yes,Yes
+PRJ000280,CMP76132,Horizon Workflow Optimization Initiative,2021-02-24,,Active,Employee Onboarding,67,504186,393838,78.1,Information Technology,PwC,Germany,Transportation & Logistics,5420,Yes,No
+PRJ000281,CMP53764,Titan Task Automation Phase II,2021-11-28,2022-11-17,Completed,Invoice Processing,70,364163,554378,152.2,Sales & Marketing,PwC,France,Banking & Financial Services,62218,No,Yes
+PRJ000282,CMP53924,Prism Interface Link Platform,2023-08-16,2024-08-30,Completed,Invoice Processing,70,93521,35801,38.3,Legal & Compliance,Cognizant,South Africa,Nonprofit & NGO,6724,No,Yes
+PRJ000283,CMP88901,Sentinel Process Agent Optimizer,2025-02-02,,Planning,System Integration,33,518290,792074,152.8,Customer Support,PwC,Australia,Telecommunications,33420,No,No
+PRJ000284,CMP53881,Fusion Intelligence Flow Platform,2020-12-27,2021-07-05,Completed,Invoice Processing,78,264238,462622,175.1,Customer Support,Accenture,France,Government & Public Sector,75732,Yes,Yes
+PRJ000285,CMP25782,Apex Data Sync Phase II,2021-06-21,2022-07-13,Completed,Employee Onboarding,65,658184,886462,134.7,Operations,Deloitte,United States,Retail & E-commerce,56254,Yes,No
+PRJ000286,CMP75461,Titan Intelligence Flow Optimizer,2023-11-25,2024-06-19,Completed,Report Generation,8,468128,252655,54,Human Resources,Tech Mahindra,United Kingdom,Telecommunications,15102,No,No
+PRJ000287,CMP15188,Helios System Integration Solutions,2019-06-23,2020-01-19,Completed,Customer Onboarding,86,663511,1066373,160.7,Legal & Compliance,Deloitte,India,Transportation & Logistics,37963,Yes,Yes
+PRJ000288,CMP33228,Titan Robotic Controller Solutions,2019-09-04,2020-04-02,Completed,Email Automation,21,311241,555206,178.4,Customer Onboarding,Wipro,Germany,Banking & Financial Services,68891,Yes,Yes
+PRJ000289,CMP72975,Phoenix Process Reengineering Nexus,2022-06-26,2022-11-12,Completed,Customer Onboarding,29,23636,48764,206.3,Legal & Compliance,EXL Service,Brazil,Retail & E-commerce,8953,Yes,Yes
+PRJ000290,CMP73815,Titan Process Agent Solutions,2022-07-02,2023-03-14,Completed,Customer Onboarding,7,379434,748641,197.3,Information Technology,Cognizant,Canada,Telecommunications,36934,No,Yes
+PRJ000291,CMP88850,Delta Robotic Controller v3,2020-03-01,,On Hold,Email Automation,22,218708,123980,56.7,Finance & Accounting,Genpact,United Kingdom,Manufacturing,78670,Yes,Yes
+PRJ000292,CMP47059,Matrix Digital Transformation v3,2025-07-05,,Active,System Integration,52,380665,243815,64,Supply Chain & Logistics,Cognizant,Vietnam,Healthcare & Pharmaceuticals,34360,Yes,No
+PRJ000293,CMP28716,Apex Mechanized Stream Phase II,2020-07-12,2020-09-26,Completed,Customer Onboarding,47,33362,29784,89.3,Human Resources,PwC,Brazil,Banking & Financial Services,45926,Yes,No
+PRJ000294,CMP83052,Helios System Integration Optimizer,2020-12-06,2021-07-18,Completed,Email Automation,32,404811,783294,193.5,Customer Onboarding,Capgemini,Canada,Healthcare & Pharmaceuticals,50013,No,Yes
+PRJ000295,CMP72588,Krypton Process Agent Core,2020-02-06,,On Hold,Chatbot Deployment,65,409626,499595,122,Human Resources,PwC,Canada,Retail & E-commerce,50030,Yes,No
+PRJ000296,CMP39346,Delta Task Automation v3,2023-02-28,2024-05-04,Completed,Report Generation,7,677249,830032,122.6,Supply Chain & Logistics,Cognizant,Germany,Transportation & Logistics,82275,Yes,No
+PRJ000297,CMP83633,Prism Process Agent Initiative,2024-09-22,2025-02-17,Completed,Email Automation,47,151869,246381,162.2,Operations,Cyient,Singapore,Manufacturing,5693,Yes,Yes
+PRJ000298,CMP58067,Phoenix Workflow Optimization Platform,2024-08-24,2025-05-05,Completed,Data Entry,42,232384,126972,54.6,Customer Onboarding,PwC,Brazil,Telecommunications,2510,Yes,Yes
+PRJ000299,CMP11183,Apex Task Automation Engine,2023-01-10,2023-03-15,Completed,Employee Onboarding,32,186722,71356,38.2,Information Technology,PwC,Singapore,Mining & Metals,58201,Yes,Yes
+PRJ000300,CMP69807,Atlas Data Sync Phase II,2024-08-15,2024-11-12,Completed,Customer Onboarding,83,547803,411293,75.1,Human Resources,Accenture,France,Government & Public Sector,83779,No,No
+PRJ000301,CMP24555,Synapse Automation Platform,2018-07-04,2018-09-19,Completed,System Integration,16,570121,1050074,184.2,Human Resources,Cyient,Vietnam,Healthcare & Pharmaceuticals,34245,Yes,Yes
+PRJ000302,CMP45656,Fusion RPA Deployment Project,2021-06-10,,Planning,Invoice Processing,56,554610,435847,78.6,Operations,Capgemini,Vietnam,Manufacturing,50490,No,Yes
+PRJ000303,CMP62457,Titan Intelligence Flow Solutions,2024-06-14,2024-08-19,Completed,Employee Onboarding,31,218153,228476,104.7,Content Moderation,EXL Service,France,Healthcare & Pharmaceuticals,7310,Yes,No
+PRJ000304,CMP28954,Nova Process Reengineering Solutions,2024-07-15,,Active,Report Generation,83,463022,419199,90.5,Customer Onboarding,Tech Mahindra,Brazil,Banking & Financial Services,71607,Yes,No
+PRJ000305,CMP63277,Quantum Process Reengineering Optimizer,2021-11-13,,Planning,Customer Onboarding,8,683898,723908,105.9,Supply Chain & Logistics,Cyient,Vietnam,Nonprofit & NGO,62046,Yes,Yes
+PRJ000306,CMP60723,Echo Data Pipeline Integrator,2023-04-02,2024-01-28,Completed,Email Automation,32,356188,562368,157.9,Operations,Deloitte,Singapore,Energy & Utilities,56104,Yes,Yes
+PRJ000307,CMP84586,Delta Data Sync Initiative,2019-11-05,,On Hold,Employee Onboarding,73,199633,143449,71.9,Legal & Compliance,Deloitte,Germany,Transportation & Logistics,42313,Yes,No
+PRJ000308,CMP65420,Matrix Automation v3,2020-06-05,2021-01-05,Completed,Email Automation,23,254756,120182,47.2,Finance & Accounting,PwC,Australia,Banking & Financial Services,29090,Yes,No
+PRJ000309,CMP60521,Aura Data Pipeline Platform,2018-01-24,2019-01-30,Completed,Invoice Processing,28,437252,835687,191.1,Human Resources,EY,United States,Nonprofit & NGO,14737,Yes,Yes
+PRJ000310,CMP78623,Prism Workflow Optimization System,2022-04-20,2022-12-04,Completed,Claims Processing,81,467244,336213,72,Legal & Compliance,Deloitte,Japan,Energy & Utilities,67288,Yes,Yes
+PRJ000311,CMP12642,Echo Intelligence Flow Initiative,2024-01-14,2024-11-27,Completed,Invoice Processing,48,87377,117695,134.7,Content Moderation,Genpact,Germany,Nonprofit & NGO,72177,No,Yes
+PRJ000312,CMP62008,Quantum Digital Transformation v3,2018-01-28,2018-07-30,Completed,Report Generation,60,255500,256051,100.2,Customer Support,Wipro,United States,Mining & Metals,58374,No,Yes
+PRJ000313,CMP35120,Pulse Digital Transformation Optimizer,2022-04-18,,Active,Customer Onboarding,50,602670,866207,143.7,Customer Onboarding,EY,United States,Government & Public Sector,54613,Yes,Yes
+PRJ000314,CMP15807,Delta RPA Deployment Framework,2019-08-21,2020-08-29,Completed,Data Entry,32,308162,264849,85.9,Customer Onboarding,Capgemini,India,Government & Public Sector,22528,Yes,Yes
+PRJ000315,CMP57367,Nova Interface Link Core,2021-09-11,2022-10-01,Completed,Data Entry,37,548120,635086,115.9,Human Resources,Capgemini,Japan,Healthcare & Pharmaceuticals,29613,No,No
+PRJ000316,CMP20472,Sierra Digital Transformation Initiative,2024-08-12,,Active,Employee Onboarding,54,395839,424256,107.2,Customer Onboarding,Capgemini,United Kingdom,Government & Public Sector,27943,Yes,No
+PRJ000317,CMP23544,Zenith Intelligence Flow System,2025-04-20,2026-03-07,Completed,Claims Processing,78,518261,773988,149.3,Human Resources,Deloitte,Canada,Nonprofit & NGO,40271,Yes,Yes
+PRJ000318,CMP10337,Zenith Data Sync Phase II,2020-10-03,2021-07-23,Completed,Email Automation,63,605866,315170,52,Information Technology,Tech Mahindra,France,Telecommunications,77089,Yes,Yes
+PRJ000319,CMP91319,Horizon System Integration Suite,2023-10-11,2024-08-15,Completed,Email Automation,25,597529,750322,125.6,Customer Support,Wipro,South Africa,Retail & E-commerce,58277,Yes,No
+PRJ000320,CMP12468,Horizon Automation System,2020-11-11,2021-01-31,Completed,Customer Onboarding,25,81662,66895,81.9,Sales & Marketing,PwC,Germany,Banking & Financial Services,24051,No,No
+PRJ000321,CMP92256,Phoenix Robotic Controller System,2023-10-18,2024-07-03,Completed,System Integration,30,726794,315744,43.4,Supply Chain & Logistics,Cognizant,South Africa,Mining & Metals,30344,Yes,Yes
+PRJ000322,CMP88352,Titan Process Agent Project,2023-01-12,2023-04-08,Completed,Report Generation,65,59527,54532,91.6,Supply Chain & Logistics,Deloitte,Germany,Government & Public Sector,73255,No,Yes
+PRJ000323,CMP91614,Apex Task Automation v3,2021-11-10,2022-10-24,Completed,Claims Processing,63,290809,471401,162.1,Content Moderation,Cyient,Vietnam,Energy & Utilities,8770,No,No
+PRJ000324,CMP48869,Nova Workflow Optimization System,2024-03-12,2024-07-10,Completed,Inventory Management,62,458959,623856,135.9,Finance & Accounting,Accenture,Singapore,Mining & Metals,11800,No,Yes
+PRJ000325,CMP11636,Echo Operations Sync Core,2025-07-23,2026-02-06,Completed,Customer Onboarding,3,424031,558282,131.7,Supply Chain & Logistics,Cognizant,Canada,Transportation & Logistics,68787,No,Yes
+PRJ000326,CMP30461,Zenith Process Agent Initiative,2022-04-06,,On Hold,Invoice Processing,48,103127,110117,106.8,Content Moderation,Capgemini,France,Energy & Utilities,57260,Yes,Yes
+PRJ000327,CMP53481,Core Process Agent Nexus,2020-08-28,,Planning,Employee Onboarding,87,260081,103694,39.9,Operations,PwC,Singapore,Retail & E-commerce,61167,Yes,No
+PRJ000328,CMP79917,Zenith Mechanized Stream Suite,2025-08-11,2025-11-30,Completed,Claims Processing,20,585616,1211057,206.8,Sales & Marketing,Capgemini,Germany,Government & Public Sector,43029,No,No
+PRJ000329,CMP76474,Horizon Interface Link Solutions,2024-12-03,2025-03-12,Completed,Customer Onboarding,27,316547,115727,36.6,Human Resources,Infosys,South Africa,Telecommunications,36063,Yes,Yes
+PRJ000330,CMP96850,Vertex Operations Sync Phase II,2019-06-21,2019-10-12,Completed,Invoice Processing,71,703015,1356825,193,Content Moderation,Capgemini,Australia,Nonprofit & NGO,7566,No,No
+PRJ000331,CMP25192,Vanguard System Integration System,2023-06-23,,Active,Employee Onboarding,5,231282,146464,63.3,Legal & Compliance,Infosys,South Africa,Healthcare & Pharmaceuticals,63464,Yes,Yes
+PRJ000332,CMP57103,Atlas Cognitive Stream Initiative,2020-05-23,2021-06-28,Completed,Employee Onboarding,44,716854,356534,49.7,Human Resources,PwC,Singapore,Energy & Utilities,39144,No,Yes
+PRJ000333,CMP99019,Aura Data Sync System,2024-12-06,2025-03-30,Completed,Inventory Management,74,29015,26620,91.7,Finance & Accounting,EY,United Kingdom,Manufacturing,15184,No,Yes
+PRJ000334,CMP18384,Vertex Data Sync Phase II,2024-10-19,2025-05-04,Completed,Employee Onboarding,87,136946,48582,35.5,Finance & Accounting,Genpact,India,Government & Public Sector,78982,Yes,No
+PRJ000335,CMP53149,Phoenix Data Pipeline Platform,2024-11-12,2025-11-12,Completed,Email Automation,84,100143,161559,161.3,Supply Chain & Logistics,Deloitte,Germany,Energy & Utilities,76896,Yes,Yes
+PRJ000336,CMP21095,Sentinel Interface Link Project,2024-07-09,2024-12-22,Completed,Employee Onboarding,4,189428,189957,100.3,Customer Onboarding,Deloitte,Japan,Transportation & Logistics,17841,Yes,Yes
+PRJ000337,CMP82214,Delta System Integration Solutions,2021-04-27,,Planning,Chatbot Deployment,17,409346,689592,168.5,Supply Chain & Logistics,Genpact,Singapore,Telecommunications,26655,No,No
+PRJ000338,CMP19122,Vertex Digital Transformation Nexus,2024-10-13,,Planning,Invoice Processing,61,202128,288489,142.7,Sales & Marketing,Genpact,India,Banking & Financial Services,25956,No,Yes
+PRJ000339,CMP97256,Aura Task Automation Engine,2018-09-12,,On Hold,Report Generation,69,597529,642653,107.6,Content Moderation,Infosys,Vietnam,Nonprofit & NGO,80782,Yes,Yes
+PRJ000340,CMP78877,Core System Integration Platform,2022-01-19,2023-04-11,Completed,Employee Onboarding,63,90225,166213,184.2,Supply Chain & Logistics,Genpact,Germany,Manufacturing,43497,No,No
+PRJ000341,CMP46990,Krypton Robotic Controller Suite,2023-06-05,,Planning,Employee Onboarding,42,502911,160007,31.8,Legal & Compliance,Infosys,France,Telecommunications,49450,Yes,Yes
+PRJ000342,CMP86970,Atlas Data Sync Project,2024-01-20,2024-09-07,Completed,Customer Onboarding,31,543191,621560,114.4,Operations,Tech Mahindra,Japan,Banking & Financial Services,33664,Yes,Yes
+PRJ000343,CMP19624,Helios Process Reengineering Optimizer,2019-03-28,2020-06-01,Completed,Chatbot Deployment,16,107829,62904,58.3,Operations,Capgemini,France,Telecommunications,63277,No,Yes
+PRJ000344,CMP76178,Phoenix Interface Link Nexus,2021-06-05,2022-01-11,Completed,Invoice Processing,20,614063,410462,66.8,Operations,Accenture,South Africa,Energy & Utilities,52624,No,Yes
+PRJ000345,CMP62965,Titan Interface Link Phase II,2018-06-02,2019-07-21,Completed,Employee Onboarding,51,81996,116993,142.7,Operations,Wipro,United States,Telecommunications,52685,Yes,Yes
+PRJ000346,CMP32579,Prism Robotic Controller Initiative,2024-03-27,2024-06-04,Completed,Customer Onboarding,71,281468,436811,155.2,Finance & Accounting,Accenture,Germany,Telecommunications,27034,Yes,Yes
+PRJ000347,CMP21351,Apex Interface Link System,2023-05-07,2023-09-06,Completed,Invoice Processing,26,344643,230020,66.7,Customer Onboarding,EXL Service,United States,Transportation & Logistics,70255,Yes,No
+PRJ000348,CMP10172,Orbit Digital Transformation Integrator,2020-04-19,2021-03-29,Completed,Customer Onboarding,26,378044,692042,183.1,Supply Chain & Logistics,Infosys,Vietnam,Banking & Financial Services,37409,No,Yes
+PRJ000349,CMP11571,Aura Process Agent Nexus,2021-02-27,,Planning,Claims Processing,24,462288,699435,151.3,Finance & Accounting,Wipro,Singapore,Mining & Metals,83196,Yes,Yes
+PRJ000350,CMP80461,Phoenix RPA Deployment Optimizer,2021-06-23,2021-08-29,Completed,Email Automation,41,92293,147471,159.8,Operations,Deloitte,United Kingdom,Government & Public Sector,46043,No,No
+PRJ000351,CMP37997,Horizon Operations Sync Optimizer,2020-11-27,,Planning,Email Automation,4,25862,34853,134.8,Human Resources,Accenture,Canada,Mining & Metals,59429,Yes,Yes
+PRJ000352,CMP74397,Sierra Mechanized Stream v3,2019-04-20,2019-11-08,Completed,Invoice Processing,17,688892,1183169,171.7,Finance & Accounting,EY,Germany,Energy & Utilities,8350,Yes,Yes
+PRJ000353,CMP42519,Echo Data Sync Engine,2022-12-25,2023-10-22,Completed,Customer Onboarding,67,399624,605226,151.4,Finance & Accounting,Accenture,France,Telecommunications,36006,Yes,Yes
+PRJ000354,CMP47145,Pulse Operations Sync Nexus,2023-04-25,2023-07-10,Completed,Data Entry,68,50247,30074,59.9,Information Technology,Deloitte,Japan,Government & Public Sector,11499,Yes,Yes
+PRJ000355,CMP25291,Prism Digital Transformation Optimizer,2025-12-28,,Planning,System Integration,3,101085,169849,168,Customer Onboarding,Tech Mahindra,France,Government & Public Sector,52183,No,Yes
+PRJ000356,CMP15053,Zenith Task Automation Core,2018-12-02,2019-08-21,Completed,Report Generation,54,757536,556314,73.4,Finance & Accounting,PwC,France,Mining & Metals,42682,Yes,Yes
+PRJ000357,CMP74134,Pulse Data Pipeline v3,2018-08-19,2019-06-18,Completed,Invoice Processing,79,127174,169243,133.1,Supply Chain & Logistics,Genpact,Singapore,Government & Public Sector,20180,Yes,Yes
+PRJ000358,CMP85517,Nova System Integration Project,2024-02-28,2025-04-06,Completed,System Integration,16,41062,55772,135.8,Information Technology,Tech Mahindra,United States,Mining & Metals,33323,No,Yes
+PRJ000359,CMP36748,Phoenix Digital Transformation Nexus,2025-07-12,2026-05-16,Completed,Claims Processing,85,726273,676933,93.2,Legal & Compliance,EY,South Africa,Nonprofit & NGO,10110,No,Yes
+PRJ000360,CMP30625,Phoenix Process Agent Integrator,2022-04-06,,Active,Employee Onboarding,13,714147,945167,132.3,Human Resources,Accenture,United Kingdom,Manufacturing,71072,No,Yes
+PRJ000361,CMP13669,Titan Mechanized Stream Suite,2021-06-08,,Active,Customer Onboarding,70,292355,300615,102.8,Supply Chain & Logistics,EY,Japan,Telecommunications,81953,Yes,Yes
+PRJ000362,CMP12730,Vertex Interface Link Framework,2023-07-03,2024-09-04,Completed,Data Entry,72,642984,1214565,188.9,Supply Chain & Logistics,EXL Service,United Kingdom,Government & Public Sector,58689,Yes,Yes
+PRJ000363,CMP74331,Core RPA Deployment Project,2019-06-12,2020-08-07,Completed,Chatbot Deployment,64,68713,123123,179.2,Sales & Marketing,Cognizant,Brazil,Retail & E-commerce,54954,No,No
+PRJ000364,CMP32951,Helios Data Sync Optimizer,2021-09-11,2022-02-23,Completed,System Integration,59,481323,625265,129.9,Sales & Marketing,Tech Mahindra,United Kingdom,Government & Public Sector,26279,Yes,Yes
+PRJ000365,CMP76486,Synapse Data Pipeline Suite,2020-06-16,2021-08-29,Completed,Email Automation,35,69156,137981,199.5,Operations,Infosys,Australia,Telecommunications,76295,No,Yes
+PRJ000366,CMP16437,Atlas Intelligence Flow Framework,2024-01-11,2024-03-20,Completed,System Integration,78,697087,440383,63.2,Operations,Wipro,France,Manufacturing,80565,Yes,Yes
+PRJ000367,CMP39782,Delta Workflow Optimization Framework,2023-04-04,2024-01-16,Completed,Inventory Management,22,98487,174937,177.6,Legal & Compliance,Capgemini,Japan,Manufacturing,50118,No,No
+PRJ000368,CMP64823,Krypton Data Sync Suite,2018-07-15,2019-09-15,Completed,Claims Processing,9,105265,75779,72,Content Moderation,Tech Mahindra,Brazil,Nonprofit & NGO,18918,Yes,Yes
+PRJ000369,CMP29961,Nova Cognitive Stream Core,2025-10-17,2026-12-23,Completed,Employee Onboarding,40,482078,182109,37.8,Content Moderation,Cognizant,South Africa,Banking & Financial Services,83475,Yes,Yes
+PRJ000370,CMP76860,Horizon RPA Deployment Initiative,2020-05-21,2020-10-20,Completed,Data Entry,59,712498,1218387,171,Sales & Marketing,PwC,Singapore,Mining & Metals,24541,No,No
+PRJ000371,CMP41764,Phoenix Workflow Optimization System,2024-05-21,2025-04-04,Completed,System Integration,24,750589,1329653,177.1,Human Resources,Deloitte,Australia,Healthcare & Pharmaceuticals,82736,No,Yes
+PRJ000372,CMP38394,Matrix Workflow Optimization Project,2021-08-11,2021-12-01,Completed,Customer Onboarding,47,276952,474802,171.4,Finance & Accounting,Wipro,Singapore,Nonprofit & NGO,27389,Yes,No
+PRJ000373,CMP68735,Atlas Operations Sync Optimizer,2025-10-17,2026-03-29,Completed,Email Automation,67,349918,627582,179.4,Customer Onboarding,Wipro,Brazil,Mining & Metals,37995,No,No
+PRJ000374,CMP84873,Nova Process Agent Initiative,2025-05-24,,Active,Email Automation,66,530670,828277,156.1,Content Moderation,PwC,India,Nonprofit & NGO,47421,Yes,Yes
+PRJ000375,CMP78270,Orbit Digital Transformation v3,2018-11-05,2019-10-09,Completed,Invoice Processing,63,686298,879658,128.2,Supply Chain & Logistics,EY,Germany,Government & Public Sector,11003,No,No
+PRJ000376,CMP35042,Core Cognitive Stream Engine,2020-11-06,2021-07-14,Completed,Inventory Management,42,123735,188496,152.3,Content Moderation,PwC,Singapore,Energy & Utilities,6331,No,Yes
+PRJ000377,CMP82865,Horizon Data Pipeline Engine,2020-04-21,2021-04-05,Completed,System Integration,62,61416,30311,49.4,Customer Onboarding,PwC,United States,Retail & E-commerce,46160,No,Yes
+PRJ000378,CMP14410,Sierra Data Sync Project,2023-07-02,2024-06-25,Completed,Data Entry,78,477652,817175,171.1,Sales & Marketing,Capgemini,Germany,Manufacturing,79572,Yes,Yes
+PRJ000379,CMP43482,Delta Digital Transformation Optimizer,2023-07-19,,Planning,Customer Onboarding,5,27270,42371,155.4,Legal & Compliance,Capgemini,Germany,Retail & E-commerce,44690,Yes,Yes
+PRJ000380,CMP77089,Matrix Robotic Controller Core,2025-08-18,2026-10-03,Completed,Claims Processing,63,726672,1382380,190.2,Customer Onboarding,Capgemini,United States,Healthcare & Pharmaceuticals,11547,No,Yes
+PRJ000381,CMP39895,Horizon Operations Sync Optimizer,2025-11-21,2026-10-10,Completed,System Integration,72,576668,728588,126.3,Operations,Cognizant,France,Retail & E-commerce,48421,Yes,Yes
+PRJ000382,CMP98176,Orbit Digital Transformation Phase II,2021-08-04,,Planning,Claims Processing,30,328680,648008,197.2,Operations,EXL Service,Vietnam,Manufacturing,21328,No,Yes
+PRJ000383,CMP12612,Fusion Automation v3,2018-04-21,,On Hold,Customer Onboarding,15,221879,319491,144,Human Resources,Infosys,France,Manufacturing,44017,No,Yes
+PRJ000384,CMP59340,Aura Mechanized Stream Phase II,2021-02-17,,On Hold,Chatbot Deployment,62,452905,840298,185.5,Sales & Marketing,Deloitte,Canada,Nonprofit & NGO,82617,No,Yes
+PRJ000385,CMP44391,Apex Process Reengineering Solutions,2020-06-02,2020-08-26,Completed,Report Generation,76,504288,832836,165.2,Supply Chain & Logistics,Cyient,France,Nonprofit & NGO,73354,No,No
+PRJ000386,CMP78379,Sierra Data Sync v3,2024-12-25,2025-11-15,Completed,Inventory Management,47,521827,572736,109.8,Finance & Accounting,Genpact,Australia,Mining & Metals,84147,No,Yes
+PRJ000387,CMP10085,Phoenix Interface Link Framework,2020-12-19,2022-01-24,Completed,Report Generation,64,547662,597246,109.1,Legal & Compliance,Tech Mahindra,Japan,Nonprofit & NGO,4065,Yes,Yes
+PRJ000388,CMP38607,Fusion Cognitive Stream Core,2019-11-10,2020-02-19,Completed,Email Automation,15,584274,708456,121.3,Customer Support,Cognizant,Germany,Government & Public Sector,46037,Yes,Yes
+PRJ000389,CMP64902,Echo Workflow Optimization Framework,2018-04-22,2019-05-22,Completed,Invoice Processing,38,188098,237732,126.4,Supply Chain & Logistics,EXL Service,United States,Telecommunications,51426,No,No
+PRJ000390,CMP71224,Echo Digital Transformation Framework,2019-07-04,,On Hold,Claims Processing,25,629834,781161,124,Legal & Compliance,Tech Mahindra,India,Banking & Financial Services,6836,Yes,No
+PRJ000391,CMP16446,Vanguard Interface Link Platform,2020-02-23,,On Hold,Customer Onboarding,80,19287,11941,61.9,Customer Onboarding,Infosys,South Africa,Energy & Utilities,29456,Yes,Yes
+PRJ000392,CMP12810,Vanguard Intelligence Flow v3,2023-08-23,,Planning,Email Automation,82,457331,627287,137.2,Finance & Accounting,Capgemini,Canada,Mining & Metals,46521,Yes,No
+PRJ000393,CMP20174,Prism Data Sync Optimizer,2022-05-24,,Active,Customer Onboarding,19,351745,553773,157.4,Finance & Accounting,PwC,South Africa,Banking & Financial Services,45789,No,Yes
+PRJ000394,CMP46166,Pulse Data Sync Optimizer,2020-02-14,2021-04-30,Completed,Inventory Management,81,242792,296360,122.1,Customer Onboarding,EXL Service,Vietnam,Government & Public Sector,38504,No,Yes
+PRJ000395,CMP79608,Vertex Process Reengineering Optimizer,2024-05-07,2025-03-09,Completed,Inventory Management,28,220810,354513,160.6,Supply Chain & Logistics,EY,India,Telecommunications,4044,Yes,No
+PRJ000396,CMP17486,Vertex System Integration Integrator,2018-11-21,2019-08-31,Completed,Data Entry,51,737029,1330138,180.5,Customer Onboarding,EY,Japan,Nonprofit & NGO,23857,Yes,No
+PRJ000397,CMP45484,Krypton Process Agent Project,2025-01-16,2025-11-30,Completed,Email Automation,63,232221,222760,95.9,Information Technology,Deloitte,South Africa,Retail & E-commerce,42241,Yes,Yes
+PRJ000398,CMP92190,Aura Cognitive Stream Phase II,2018-06-25,2018-10-27,Completed,Email Automation,83,145131,220577,152,Supply Chain & Logistics,Capgemini,United States,Banking & Financial Services,52015,No,No
+PRJ000399,CMP69955,Aura Digital Transformation Framework,2024-09-02,2024-11-09,Completed,Chatbot Deployment,19,138053,177202,128.4,Customer Support,Cognizant,Singapore,Retail & E-commerce,67254,No,No
+PRJ000400,CMP46191,Matrix Interface Link Core,2025-01-07,2025-07-06,Completed,Employee Onboarding,21,624935,736446,117.8,Sales & Marketing,Infosys,India,Nonprofit & NGO,80415,Yes,Yes
+PRJ000401,CMP42521,Zenith RPA Deployment System,2020-05-01,,Planning,Chatbot Deployment,59,753040,980453,130.2,Supply Chain & Logistics,Cyient,Germany,Retail & E-commerce,4817,No,No
+PRJ000402,CMP41660,Helios Data Sync Nexus,2021-12-03,,On Hold,Claims Processing,47,579983,370231,63.8,Customer Onboarding,Cognizant,South Africa,Healthcare & Pharmaceuticals,64793,No,Yes
+PRJ000403,CMP69726,Pulse Workflow Optimization Framework,2019-10-27,2020-06-23,Completed,Chatbot Deployment,11,628363,479117,76.2,Sales & Marketing,Infosys,Australia,Government & Public Sector,22685,No,Yes
+PRJ000404,CMP24222,Fusion Digital Transformation v3,2023-04-18,,Active,Customer Onboarding,36,503299,1039915,206.6,Content Moderation,Tech Mahindra,Canada,Mining & Metals,77723,Yes,Yes
+PRJ000405,CMP25630,Apex Robotic Controller Initiative,2022-02-07,2022-06-08,Completed,System Integration,69,396802,609471,153.6,Sales & Marketing,EXL Service,South Africa,Manufacturing,9759,No,Yes
+PRJ000406,CMP33240,Echo Automation Phase II,2024-08-05,2025-05-13,Completed,Employee Onboarding,25,659118,1019654,154.7,Information Technology,EXL Service,Japan,Energy & Utilities,7746,No,Yes
+PRJ000407,CMP15624,Matrix Workflow Optimization System,2020-03-24,,On Hold,Chatbot Deployment,34,268245,474687,177,Information Technology,Genpact,France,Telecommunications,68676,Yes,Yes
+PRJ000408,CMP92137,Sierra Workflow Optimization Initiative,2019-04-19,2019-10-22,Completed,Claims Processing,23,515301,191478,37.2,Information Technology,Infosys,Australia,Retail & E-commerce,37879,Yes,Yes
+PRJ000409,CMP96455,Vanguard Interface Link Initiative,2020-10-27,2021-07-19,Completed,Customer Onboarding,72,215059,228756,106.4,Human Resources,Deloitte,India,Mining & Metals,61660,Yes,Yes
+PRJ000410,CMP56886,Krypton Interface Link Suite,2020-01-01,2020-04-12,Completed,Invoice Processing,64,297129,544801,183.4,Information Technology,Deloitte,Germany,Retail & E-commerce,76308,Yes,Yes
+PRJ000411,CMP33137,Matrix Robotic Controller Integrator,2025-08-15,2026-05-09,Completed,Chatbot Deployment,85,675544,800475,118.5,Finance & Accounting,Capgemini,Brazil,Government & Public Sector,10661,Yes,Yes
+PRJ000412,CMP50699,Quantum Data Pipeline v3,2022-06-11,2023-07-18,Completed,Data Entry,26,238320,209817,88,Customer Support,EY,Vietnam,Mining & Metals,25963,No,Yes
+PRJ000413,CMP78494,Matrix Robotic Controller Phase II,2023-11-04,,Planning,System Integration,54,310812,274367,88.3,Human Resources,EY,Australia,Manufacturing,62478,Yes,Yes
+PRJ000414,CMP75102,Zenith Digital Transformation Platform,2023-03-14,,Planning,Invoice Processing,54,119263,63051,52.9,Supply Chain & Logistics,PwC,Brazil,Government & Public Sector,44112,Yes,Yes
+PRJ000415,CMP65600,Horizon Operations Sync System,2025-10-10,2026-06-16,Completed,Email Automation,70,721643,683874,94.8,Content Moderation,PwC,Singapore,Manufacturing,84953,No,Yes
+PRJ000416,CMP54846,Nova Cognitive Stream v3,2023-05-16,2024-02-18,Completed,Inventory Management,11,256655,138641,54,Content Moderation,Cognizant,Japan,Retail & E-commerce,14001,Yes,No
+PRJ000417,CMP75738,Delta Intelligence Flow Suite,2022-10-19,2023-11-20,Completed,Claims Processing,3,202723,175388,86.5,Customer Onboarding,EY,Brazil,Telecommunications,29305,No,Yes
+PRJ000418,CMP10491,Apex Process Agent System,2024-03-06,2024-05-18,Completed,Chatbot Deployment,5,489592,990908,202.4,Content Moderation,Cyient,United States,Retail & E-commerce,2025,Yes,Yes
+PRJ000419,CMP65170,Titan Mechanized Stream Solutions,2022-08-08,2023-03-31,Completed,Chatbot Deployment,60,423045,137601,32.5,Finance & Accounting,Cyient,France,Energy & Utilities,21600,No,Yes
+PRJ000420,CMP59921,Synapse Data Pipeline Platform,2020-02-24,2021-02-17,Completed,System Integration,58,152663,222070,145.5,Information Technology,Infosys,South Africa,Retail & E-commerce,9771,Yes,No
+PRJ000421,CMP15913,Matrix Digital Transformation Solutions,2023-03-23,2023-12-20,Completed,Email Automation,31,206677,186772,90.4,Supply Chain & Logistics,Cognizant,United Kingdom,Mining & Metals,19557,Yes,Yes
+PRJ000422,CMP67537,Vanguard Cognitive Stream v3,2024-10-26,,Active,Invoice Processing,72,370229,486075,131.3,Sales & Marketing,Cognizant,Australia,Transportation & Logistics,34812,No,No
+PRJ000423,CMP34292,Delta Interface Link Phase II,2025-04-02,2026-05-16,Completed,Data Entry,13,53070,48520,91.4,Finance & Accounting,Wipro,Singapore,Retail & E-commerce,5761,No,Yes
+PRJ000424,CMP12090,Orbit Interface Link Suite,2018-01-25,2018-09-22,Completed,Chatbot Deployment,82,540228,332537,61.6,Customer Support,Deloitte,France,Retail & E-commerce,12866,Yes,No
+PRJ000425,CMP25986,Sentinel RPA Deployment v3,2020-12-15,2022-03-18,Completed,Claims Processing,20,121580,250549,206.1,Legal & Compliance,Infosys,India,Telecommunications,62491,No,No
+PRJ000426,CMP17819,Zenith Task Automation Optimizer,2022-08-03,,Active,Inventory Management,79,631857,949044,150.2,Sales & Marketing,Cyient,Brazil,Healthcare & Pharmaceuticals,56634,No,No
+PRJ000427,CMP53910,Echo Automation Project,2021-07-04,,On Hold,System Integration,67,687467,1412742,205.5,Finance & Accounting,Capgemini,Canada,Nonprofit & NGO,59717,Yes,No
+PRJ000428,CMP71009,Vanguard Task Automation Initiative,2019-12-05,2021-01-07,Completed,Data Entry,31,417953,699530,167.4,Content Moderation,Capgemini,South Africa,Healthcare & Pharmaceuticals,35217,No,No
+PRJ000429,CMP48618,Krypton Data Sync Platform,2023-06-15,,Active,System Integration,63,183163,97643,53.3,Human Resources,Wipro,Brazil,Healthcare & Pharmaceuticals,3415,Yes,Yes
+PRJ000430,CMP28306,Phoenix Data Sync Core,2018-10-09,,Active,Customer Onboarding,37,461918,571575,123.7,Finance & Accounting,Capgemini,Australia,Nonprofit & NGO,20179,Yes,Yes
+PRJ000431,CMP29672,Apex Digital Transformation Nexus,2023-09-28,2024-02-26,Completed,Chatbot Deployment,82,582922,645380,110.7,Supply Chain & Logistics,Deloitte,United States,Banking & Financial Services,46979,No,Yes
+PRJ000432,CMP76940,Synapse Interface Link Nexus,2023-07-13,2023-11-06,Completed,Inventory Management,59,306198,430089,140.5,Operations,Accenture,Germany,Telecommunications,64451,Yes,Yes
+PRJ000433,CMP45412,Matrix Cognitive Stream Solutions,2024-04-27,2025-04-05,Completed,Claims Processing,13,440209,923281,209.7,Supply Chain & Logistics,Tech Mahindra,Singapore,Government & Public Sector,33293,No,No
+PRJ000434,CMP14318,Sentinel System Integration Optimizer,2019-05-10,,Planning,Customer Onboarding,32,398464,821143,206.1,Customer Onboarding,Cyient,United States,Banking & Financial Services,76772,Yes,No
+PRJ000435,CMP58807,Vertex Automation Engine,2025-04-16,2026-05-06,Completed,Email Automation,77,660808,311484,47.1,Information Technology,Deloitte,Brazil,Mining & Metals,2949,Yes,Yes
+PRJ000436,CMP46833,Orbit Mechanized Stream Initiative,2021-11-21,,Planning,Claims Processing,50,687984,851868,123.8,Content Moderation,EXL Service,India,Banking & Financial Services,72503,No,No
+PRJ000437,CMP74961,Vertex System Integration Framework,2021-04-04,,On Hold,Employee Onboarding,71,538974,210867,39.1,Legal & Compliance,Cognizant,United States,Banking & Financial Services,78306,Yes,No
+PRJ000438,CMP95970,Sentinel Cognitive Stream Nexus,2019-02-18,2019-11-20,Completed,Customer Onboarding,31,178873,274301,153.3,Customer Onboarding,Genpact,United States,Energy & Utilities,9981,No,Yes
+PRJ000439,CMP74246,Quantum RPA Deployment Platform,2022-03-11,,Planning,Chatbot Deployment,82,508338,156140,30.7,Legal & Compliance,PwC,Japan,Retail & E-commerce,64347,No,No
+PRJ000440,CMP25339,Quantum Automation Optimizer,2024-04-03,2024-06-20,Completed,Data Entry,49,285501,285297,99.9,Operations,Genpact,Singapore,Mining & Metals,49720,Yes,No
+PRJ000441,CMP73406,Nova Operations Sync Platform,2025-09-23,,Planning,Invoice Processing,86,357416,318415,89.1,Legal & Compliance,Cyient,Brazil,Telecommunications,3539,Yes,No
+PRJ000442,CMP60658,Sentinel Workflow Optimization Phase II,2018-08-21,2019-06-27,Completed,Data Entry,60,637754,1070981,167.9,Operations,Genpact,India,Mining & Metals,82387,No,Yes
+PRJ000443,CMP15327,Nova Mechanized Stream Initiative,2019-01-14,2020-03-17,Completed,Employee Onboarding,4,512991,1006205,196.1,Operations,Genpact,France,Mining & Metals,77930,Yes,Yes
+PRJ000444,CMP69541,Synapse Process Agent Phase II,2024-03-17,2025-04-28,Completed,Invoice Processing,79,237053,340636,143.7,Customer Onboarding,Tech Mahindra,Canada,Healthcare & Pharmaceuticals,35771,No,Yes
+PRJ000445,CMP49538,Sierra Interface Link System,2020-02-03,,Active,Customer Onboarding,38,754732,1545466,204.8,Human Resources,Accenture,Brazil,Telecommunications,14930,Yes,Yes
+PRJ000446,CMP83844,Prism Automation Phase II,2022-08-20,2022-11-06,Completed,Employee Onboarding,51,617169,865706,140.3,Human Resources,EXL Service,Germany,Nonprofit & NGO,64292,Yes,Yes
+PRJ000447,CMP67102,Echo RPA Deployment Core,2019-11-14,2020-03-13,Completed,Report Generation,67,498935,380136,76.2,Finance & Accounting,Tech Mahindra,Japan,Telecommunications,71877,No,No
+PRJ000448,CMP15521,Pulse Operations Sync Phase II,2022-03-20,2022-05-29,Completed,Employee Onboarding,65,489516,552093,112.8,Information Technology,Cognizant,Vietnam,Nonprofit & NGO,29074,Yes,No
+PRJ000449,CMP20444,Titan Process Reengineering Optimizer,2020-11-06,2021-07-02,Completed,Employee Onboarding,41,282159,165014,58.5,Supply Chain & Logistics,Cyient,Singapore,Mining & Metals,76482,Yes,Yes
+PRJ000450,CMP64087,Synapse Workflow Optimization Nexus,2025-08-18,,Active,Data Entry,72,81463,134384,165,Human Resources,Genpact,United States,Mining & Metals,836,No,Yes
+PRJ000451,CMP21135,Pulse Data Pipeline Optimizer,2022-01-16,2022-06-29,Completed,Inventory Management,59,187548,319421,170.3,Customer Support,Genpact,Australia,Transportation & Logistics,8857,Yes,Yes
+PRJ000452,CMP99338,Quantum Data Pipeline Platform,2024-09-16,2025-05-31,Completed,Chatbot Deployment,16,611914,1234859,201.8,Customer Onboarding,PwC,United Kingdom,Energy & Utilities,48857,No,No
+PRJ000453,CMP81759,Phoenix RPA Deployment Project,2021-12-06,2022-11-19,Completed,System Integration,5,130580,109715,84,Finance & Accounting,PwC,Canada,Energy & Utilities,61636,Yes,Yes
+PRJ000454,CMP96740,Core RPA Deployment Optimizer,2023-04-20,2024-07-03,Completed,System Integration,39,251796,488498,194,Supply Chain & Logistics,Infosys,India,Energy & Utilities,51399,No,Yes
+PRJ000455,CMP36784,Echo Robotic Controller Phase II,2023-06-20,,Active,System Integration,60,430655,246328,57.2,Customer Onboarding,EXL Service,Vietnam,Nonprofit & NGO,8783,Yes,Yes
+PRJ000456,CMP23036,Vanguard Robotic Controller Integrator,2020-06-26,2020-12-27,Completed,Chatbot Deployment,75,221787,372659,168,Legal & Compliance,Cyient,Singapore,Manufacturing,5806,No,Yes
+PRJ000457,CMP34057,Sentinel Process Reengineering Core,2024-03-25,2025-02-10,Completed,Report Generation,42,393494,717954,182.5,Sales & Marketing,Capgemini,Australia,Banking & Financial Services,13685,Yes,No
+PRJ000458,CMP37294,Core Mechanized Stream Integrator,2021-07-01,2022-05-29,Completed,Chatbot Deployment,25,250007,254408,101.8,Legal & Compliance,Genpact,Germany,Nonprofit & NGO,37050,Yes,Yes
+PRJ000459,CMP54388,Sentinel RPA Deployment Optimizer,2024-12-23,2025-11-21,Completed,Inventory Management,21,180563,241003,133.5,Information Technology,Capgemini,India,Transportation & Logistics,18558,Yes,Yes
+PRJ000460,CMP60306,Aura Process Agent Engine,2021-04-28,2021-08-06,Completed,Report Generation,3,705948,1356635,192.2,Legal & Compliance,PwC,Japan,Mining & Metals,76528,No,Yes
+PRJ000461,CMP26819,Apex Cognitive Stream Phase II,2024-02-19,2024-11-07,Completed,Claims Processing,62,198835,292200,147,Human Resources,Deloitte,Australia,Nonprofit & NGO,63700,Yes,Yes
+PRJ000462,CMP21031,Synapse Interface Link System,2025-05-24,2026-04-22,Completed,Customer Onboarding,67,528383,901504,170.6,Supply Chain & Logistics,Accenture,Japan,Mining & Metals,36369,Yes,No
+PRJ000463,CMP52000,Zenith Data Sync Core,2025-07-22,,Active,Claims Processing,50,79059,123660,156.4,Information Technology,Wipro,Brazil,Mining & Metals,5616,Yes,Yes
+PRJ000464,CMP18162,Orbit Process Reengineering Integrator,2020-06-17,,Active,Chatbot Deployment,80,257384,468863,182.2,Customer Onboarding,Wipro,Vietnam,Energy & Utilities,83282,No,Yes
+PRJ000465,CMP48771,Fusion Intelligence Flow System,2020-02-02,2020-08-13,Completed,Email Automation,87,54716,21781,39.8,Human Resources,Accenture,Australia,Nonprofit & NGO,12414,No,Yes
+PRJ000466,CMP96322,Vertex Process Reengineering Integrator,2024-07-09,2024-12-25,Completed,Report Generation,17,171071,246039,143.8,Customer Onboarding,Deloitte,Australia,Manufacturing,53245,Yes,Yes
+PRJ000467,CMP80844,Delta Robotic Controller Phase II,2023-04-19,2024-05-03,Completed,System Integration,57,510179,915391,179.4,Supply Chain & Logistics,Cognizant,Canada,Retail & E-commerce,29578,No,Yes
+PRJ000468,CMP60143,Aura Operations Sync Platform,2024-10-05,2025-09-19,Completed,Claims Processing,39,129448,101171,78.2,Sales & Marketing,EY,United Kingdom,Energy & Utilities,57465,Yes,No
+PRJ000469,CMP13852,Fusion Task Automation v3,2018-08-24,2018-12-15,Completed,Data Entry,35,92512,33348,36,Customer Support,Capgemini,Germany,Manufacturing,27686,Yes,Yes
+PRJ000470,CMP80734,Krypton Data Pipeline Initiative,2022-07-13,2023-08-30,Completed,Employee Onboarding,74,352096,612763,174,Content Moderation,EY,Brazil,Banking & Financial Services,43968,Yes,Yes
+PRJ000471,CMP85906,Aura Process Reengineering Core,2020-07-06,2021-08-09,Completed,Inventory Management,40,276901,109255,39.5,Finance & Accounting,Cognizant,Germany,Telecommunications,9368,Yes,No
+PRJ000472,CMP85671,Prism Task Automation Engine,2025-09-14,2026-10-24,Completed,Inventory Management,74,135984,95019,69.9,Sales & Marketing,EY,France,Retail & E-commerce,24870,No,Yes
+PRJ000473,CMP74104,Delta RPA Deployment v3,2018-12-19,,Planning,Chatbot Deployment,8,236062,104287,44.2,Customer Onboarding,Genpact,Australia,Mining & Metals,14848,Yes,Yes
+PRJ000474,CMP39649,Core Process Reengineering Integrator,2019-07-22,2020-01-03,Completed,Inventory Management,29,659176,527871,80.1,Operations,Capgemini,France,Nonprofit & NGO,20396,No,Yes
+PRJ000475,CMP47338,Phoenix RPA Deployment Core,2019-07-06,,Planning,Email Automation,74,628023,657720,104.7,Sales & Marketing,Accenture,Australia,Banking & Financial Services,9618,No,Yes
+PRJ000476,CMP11545,Sentinel System Integration Platform,2018-06-24,2019-06-11,Completed,Invoice Processing,46,423752,645764,152.4,Information Technology,EXL Service,Brazil,Healthcare & Pharmaceuticals,1173,Yes,Yes
+PRJ000477,CMP30315,Quantum Task Automation v3,2019-10-26,2020-02-09,Completed,Customer Onboarding,24,350485,339773,96.9,Supply Chain & Logistics,Genpact,South Africa,Nonprofit & NGO,84813,Yes,Yes
+PRJ000478,CMP72524,Sierra Mechanized Stream Project,2020-10-02,2021-10-14,Completed,Report Generation,31,488837,695374,142.3,Human Resources,PwC,United States,Manufacturing,42128,Yes,No
+PRJ000479,CMP73702,Echo Automation Phase II,2019-11-25,2020-08-04,Completed,Report Generation,45,244281,476150,194.9,Customer Support,PwC,Canada,Transportation & Logistics,72328,Yes,Yes
+PRJ000480,CMP85642,Echo Mechanized Stream Project,2019-02-08,,On Hold,Email Automation,30,71418,123761,173.3,Customer Support,Wipro,Vietnam,Telecommunications,81430,Yes,Yes
+PRJ000481,CMP49783,Echo Intelligence Flow Solutions,2021-02-23,2022-01-08,Completed,Report Generation,58,457156,744512,162.9,Operations,Genpact,Canada,Nonprofit & NGO,44025,Yes,No
+PRJ000482,CMP93373,Helios Automation Optimizer,2025-08-22,,On Hold,System Integration,65,50728,100939,199,Customer Support,Deloitte,France,Transportation & Logistics,60737,Yes,Yes
+PRJ000483,CMP65466,Echo Digital Transformation v3,2021-10-12,2021-12-23,Completed,Email Automation,60,676468,1238248,183,Customer Onboarding,Genpact,Germany,Mining & Metals,69169,No,No
+PRJ000484,CMP85308,Nova Task Automation Nexus,2025-01-02,,Planning,System Integration,46,477832,244754,51.2,Customer Onboarding,Accenture,Japan,Retail & E-commerce,15171,Yes,Yes
+PRJ000485,CMP72722,Sentinel Data Sync Engine,2020-02-22,,Active,Inventory Management,87,137891,46723,33.9,Supply Chain & Logistics,PwC,United States,Energy & Utilities,16771,Yes,No
+PRJ000486,CMP99691,Titan Intelligence Flow Suite,2025-03-03,,Active,Inventory Management,66,372861,124367,33.4,Operations,Tech Mahindra,Brazil,Healthcare & Pharmaceuticals,37200,Yes,No
+PRJ000487,CMP45393,Synapse Task Automation Phase II,2018-12-16,2019-08-06,Completed,Chatbot Deployment,55,664683,522131,78.6,Human Resources,Tech Mahindra,United Kingdom,Healthcare & Pharmaceuticals,15144,Yes,No
+PRJ000488,CMP86436,Synapse RPA Deployment Suite,2021-02-13,2021-08-18,Completed,Data Entry,70,545119,165931,30.4,Legal & Compliance,Cognizant,Vietnam,Manufacturing,42234,Yes,No
+PRJ000489,CMP36151,Echo Workflow Optimization Project,2023-10-18,2024-06-19,Completed,Data Entry,73,467043,717768,153.7,Content Moderation,PwC,Canada,Energy & Utilities,36980,Yes,Yes
+PRJ000490,CMP46986,Core Data Pipeline v3,2021-08-01,2022-08-22,Completed,Invoice Processing,87,294124,450254,153.1,Finance & Accounting,Wipro,Germany,Transportation & Logistics,64387,No,Yes
+PRJ000491,CMP40726,Horizon Operations Sync Core,2021-03-28,2021-08-15,Completed,Customer Onboarding,71,330605,512103,154.9,Customer Support,Genpact,France,Telecommunications,84414,No,No
+PRJ000492,CMP15768,Vanguard Digital Transformation Project,2025-05-12,2025-07-18,Completed,System Integration,40,176610,279954,158.5,Customer Support,Genpact,South Africa,Manufacturing,61830,No,Yes
+PRJ000493,CMP29716,Horizon Digital Transformation Phase II,2021-01-16,,On Hold,Email Automation,47,289427,207565,71.7,Customer Support,Cognizant,Canada,Transportation & Logistics,16490,No,Yes
+PRJ000494,CMP84208,Titan System Integration v3,2022-06-04,,On Hold,Email Automation,35,158522,319895,201.8,Content Moderation,Cyient,United Kingdom,Mining & Metals,20496,Yes,Yes
+PRJ000495,CMP83576,Synapse System Integration Project,2023-01-11,2023-04-11,Completed,System Integration,21,437901,735450,167.9,Customer Onboarding,Cognizant,India,Telecommunications,16056,Yes,No
+PRJ000496,CMP94197,Echo Task Automation Phase II,2024-05-01,2024-12-24,Completed,Report Generation,38,710624,983863,138.5,Customer Onboarding,Cognizant,United States,Transportation & Logistics,51158,Yes,Yes
+PRJ000497,CMP47586,Aura Operations Sync Core,2022-02-03,2022-05-16,Completed,Claims Processing,33,494221,560167,113.3,Customer Onboarding,EXL Service,India,Mining & Metals,39278,No,Yes
+PRJ000498,CMP31330,Orbit Process Reengineering Engine,2021-01-10,,Planning,Employee Onboarding,43,156879,218429,139.2,Customer Support,Wipro,Canada,Manufacturing,26284,Yes,Yes
+PRJ000499,CMP31295,Horizon Robotic Controller System,2018-04-27,,Planning,Customer Onboarding,30,338557,142521,42.1,Customer Support,Infosys,India,Mining & Metals,48102,Yes,Yes
+PRJ000500,CMP86904,Core RPA Deployment Integrator,2018-03-28,2018-10-24,Completed,Customer Onboarding,50,125223,237025,189.3,Sales & Marketing,Genpact,Vietnam,Banking & Financial Services,63127,No,No
+PRJ000501,CMP72654,Phoenix Data Sync Suite,2020-06-16,2020-11-21,Completed,Data Entry,60,405804,695990,171.5,Supply Chain & Logistics,Wipro,United Kingdom,Retail & E-commerce,33665,Yes,Yes
+PRJ000502,CMP76258,Quantum Workflow Optimization Solutions,2021-06-17,,Planning,Email Automation,37,350324,353301,100.8,Customer Support,Cognizant,Germany,Transportation & Logistics,55613,Yes,Yes
+PRJ000503,CMP50665,Echo Cognitive Stream Suite,2025-02-06,2026-03-10,Completed,Inventory Management,81,402431,732364,182,Finance & Accounting,Deloitte,France,Telecommunications,25572,Yes,Yes
+PRJ000504,CMP30401,Zenith Task Automation Platform,2020-12-16,,Planning,Chatbot Deployment,23,108934,135456,124.3,Supply Chain & Logistics,EY,India,Transportation & Logistics,41950,Yes,Yes
+PRJ000505,CMP23801,Synapse Mechanized Stream v3,2021-04-12,2021-11-16,Completed,Report Generation,33,55454,38627,69.7,Finance & Accounting,Accenture,South Africa,Banking & Financial Services,55950,Yes,No
+PRJ000506,CMP55718,Horizon Data Pipeline Solutions,2020-11-19,,Planning,Inventory Management,86,103226,45549,44.1,Human Resources,Cognizant,Singapore,Manufacturing,65251,Yes,Yes
+PRJ000507,CMP67363,Quantum Digital Transformation Integrator,2020-02-09,,Planning,Claims Processing,61,720144,1439712,199.9,Supply Chain & Logistics,Wipro,Singapore,Government & Public Sector,58782,Yes,Yes
+PRJ000508,CMP73129,Vertex System Integration Suite,2022-07-23,,On Hold,Inventory Management,32,118233,147834,125,Information Technology,Cyient,Japan,Banking & Financial Services,81503,No,Yes
+PRJ000509,CMP31180,Pulse Task Automation Engine,2024-08-27,2024-12-08,Completed,Customer Onboarding,80,558954,1041048,186.2,Legal & Compliance,Wipro,Brazil,Telecommunications,84238,No,No
+PRJ000510,CMP39086,Phoenix Intelligence Flow Suite,2023-11-26,2024-12-05,Completed,Email Automation,30,309604,386865,125,Operations,Infosys,United Kingdom,Banking & Financial Services,56733,No,No

@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@theme {
+  --color-slate-50: #fafafa;
+  --color-slate-100: #f5f5f5;
+  --color-slate-200: #e5e5e5;
+  --color-slate-300: #d4d4d4;
+  --color-slate-400: #a3a3a3;
+  --color-slate-500: #737373;
+  --color-slate-600: #525252;
+  --color-slate-700: #404040;
+  --color-slate-800: #1c1c1c;
+  --color-slate-900: #0a0a0a;
+  --color-slate-950: #000000;
+
+  --color-indigo-50: #fafafa;
+  --color-indigo-100: #f5f5f5;
+  --color-indigo-200: #e5e5e5;
+  --color-indigo-300: #d4d4d4;
+  --color-indigo-400: #ffffff;
+  --color-indigo-500: #171717;
+  --color-indigo-600: #0c0c0c;
+  --color-indigo-700: #000000;
+  --color-indigo-800: #000000;
+  --color-indigo-900: #000000;
+  --color-indigo-950: #000000;
+
+  --color-teal-50: #fafafa;
+  --color-teal-100: #f5f5f5;
+  --color-teal-200: #e5e5e5;
+  --color-teal-300: #d4d4d4;
+  --color-teal-400: #ffffff;
+  --color-teal-500: #171717;
+  --color-teal-600: #0c0c0c;
+  --color-teal-700: #000000;
+  --color-teal-800: #000000;
+  --color-teal-900: #000000;
+  --color-teal-950: #000000;
+}
+
+@variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+}
+
+/* Custom theme overrides to change the blue/teal elements into ultra-premium charcoal and black */
+.dark {
+  /* Specific override for text highlights that were colored blue/teal/indigo */
+  .text-teal-400,
+  .text-teal-500,
+  .text-indigo-400,
+  .text-indigo-500,
+  .text-teal-600,
+  .text-indigo-600 {
+    color: #ffffff !important;
+  }
+
+  /* Hover text colors */
+  .hover\:text-teal-400:hover,
+  .hover\:text-teal-500:hover,
+  .hover\:text-indigo-400:hover,
+  .hover\:text-indigo-500:hover {
+    color: #f3f4f6 !important;
+  }
+
+  /* Gradient elements: Convert blue/teal/indigo gradients into sophisticated black/charcoal gradients */
+  .bg-gradient-to-tr,
+  .bg-gradient-to-r {
+    background-image: linear-gradient(to top right, #171717, #000000) !important;
+  }
+
+  /* Specifically for gradient text clips, use a beautiful white/silver/emerald gradient to make it super clear and visible */
+  .bg-clip-text {
+    background-image: linear-gradient(to right, #ffffff, #e2e8f0, #94a3b8) !important;
+    color: transparent !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+  }
+
+  /* Specific premium card gradients */
+  .from-slate-900.via-indigo-950.to-slate-900,
+  .from-slate-900.via-slate-800.to-indigo-950 {
+    background-image: linear-gradient(to top right, #0a0a0a, #171717, #020202) !important;
+  }
+
+  /* Glowing blur backdrops to be subtle silver instead of bright blue/indigo */
+  .bg-teal-500\/10,
+  .bg-indigo-500\/10,
+  .bg-teal-500\/5,
+  .bg-indigo-500\/5 {
+    background-color: rgba(255, 255, 255, 0.04) !important;
+  }
+
+  /* SLA and Success indicators to be vibrant emerald or pure white */
+  .text-emerald-400,
+  .text-teal-400 {
+    color: #34d399 !important;
+  }
+
+  /* Dynamic inputs and control elements to match black canvas */
+  input[type="range"] {
+    background-color: #262626 !important;
+    color: #ffffff !important;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-out forwards;
+}

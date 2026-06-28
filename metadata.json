@@ -1,0 +1,6 @@
+{
+  "name": "Automation Projects Dashboard",
+  "description": "An interactive dashboard for exploring and analyzing over 500 automation projects. Includes key performance metrics, filterable data explorer, rich visualizations, and an exportable standalone HTML file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
